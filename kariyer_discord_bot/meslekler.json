@@ -1,0 +1,5002 @@
+[
+    {
+        "id": 1,
+        "sektor": "Finans",
+        "meslek": "Kıdemli Bankacı"
+    },
+    {
+        "id": 2,
+        "sektor": "Spor",
+        "meslek": "Profesyonel Antrenör"
+    },
+    {
+        "id": 3,
+        "sektor": "Hukuk",
+        "meslek": "Junior Hakim"
+    },
+    {
+        "id": 4,
+        "sektor": "Sanat",
+        "meslek": "Kıdemli Grafik Tasarımcı"
+    },
+    {
+        "id": 5,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel Makine Mühendisi"
+    },
+    {
+        "id": 6,
+        "sektor": "Spor",
+        "meslek": "Kıdemli Futbolcu"
+    },
+    {
+        "id": 7,
+        "sektor": "Sanat",
+        "meslek": "Baş Yazar"
+    },
+    {
+        "id": 8,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Oyun Geliştirici"
+    },
+    {
+        "id": 9,
+        "sektor": "Sağlık",
+        "meslek": "Junior Psikolog"
+    },
+    {
+        "id": 10,
+        "sektor": "Sanat",
+        "meslek": "Profesyonel Grafik Tasarımcı"
+    },
+    {
+        "id": 11,
+        "sektor": "Eğitim",
+        "meslek": "Junior Eğitim Koçu"
+    },
+    {
+        "id": 12,
+        "sektor": "Spor",
+        "meslek": "Junior Futbolcu"
+    },
+    {
+        "id": 13,
+        "sektor": "Eğitim",
+        "meslek": "Baş Eğitim Koçu"
+    },
+    {
+        "id": 14,
+        "sektor": "Eğitim",
+        "meslek": "Junior Eğitim Koçu"
+    },
+    {
+        "id": 15,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Asker"
+    },
+    {
+        "id": 16,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Eğitim Koçu"
+    },
+    {
+        "id": 17,
+        "sektor": "Güvenlik",
+        "meslek": "Baş Asker"
+    },
+    {
+        "id": 18,
+        "sektor": "Medya",
+        "meslek": "Uzman Gazeteci"
+    },
+    {
+        "id": 19,
+        "sektor": "Sanat",
+        "meslek": "Junior Müzisyen"
+    },
+    {
+        "id": 20,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Veri Analisti"
+    },
+    {
+        "id": 21,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Diyetisyen"
+    },
+    {
+        "id": 22,
+        "sektor": "Finans",
+        "meslek": "Kıdemli Muhasebeci"
+    },
+    {
+        "id": 23,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Güvenlik Uzmanı"
+    },
+    {
+        "id": 24,
+        "sektor": "Finans",
+        "meslek": "Junior Yatırım Uzmanı"
+    },
+    {
+        "id": 25,
+        "sektor": "Finans",
+        "meslek": "Kıdemli Bankacı"
+    },
+    {
+        "id": 26,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Muhasebeci"
+    },
+    {
+        "id": 27,
+        "sektor": "Mühendislik",
+        "meslek": "Uzman İnşaat Mühendisi"
+    },
+    {
+        "id": 28,
+        "sektor": "Spor",
+        "meslek": "Junior Basketbolcu"
+    },
+    {
+        "id": 29,
+        "sektor": "Sanat",
+        "meslek": "Profesyonel Müzisyen"
+    },
+    {
+        "id": 30,
+        "sektor": "Sağlık",
+        "meslek": "Junior Hemşire"
+    },
+    {
+        "id": 31,
+        "sektor": "Teknoloji",
+        "meslek": "Uzman Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 32,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Öğretmen"
+    },
+    {
+        "id": 33,
+        "sektor": "Medya",
+        "meslek": "Profesyonel İçerik Üreticisi"
+    },
+    {
+        "id": 34,
+        "sektor": "Finans",
+        "meslek": "Junior Muhasebeci"
+    },
+    {
+        "id": 35,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Hakim"
+    },
+    {
+        "id": 36,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Asker"
+    },
+    {
+        "id": 37,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Veri Analisti"
+    },
+    {
+        "id": 38,
+        "sektor": "Finans",
+        "meslek": "Uzman Bankacı"
+    },
+    {
+        "id": 39,
+        "sektor": "Sağlık",
+        "meslek": "Uzman Hemşire"
+    },
+    {
+        "id": 40,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel İnşaat Mühendisi"
+    },
+    {
+        "id": 41,
+        "sektor": "Medya",
+        "meslek": "Junior Sunucu"
+    },
+    {
+        "id": 42,
+        "sektor": "Güvenlik",
+        "meslek": "Baş Güvenlik Uzmanı"
+    },
+    {
+        "id": 43,
+        "sektor": "Hukuk",
+        "meslek": "Kıdemli Savcı"
+    },
+    {
+        "id": 44,
+        "sektor": "Spor",
+        "meslek": "Uzman Futbolcu"
+    },
+    {
+        "id": 45,
+        "sektor": "Teknoloji",
+        "meslek": "Kıdemli Oyun Geliştirici"
+    },
+    {
+        "id": 46,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Hakim"
+    },
+    {
+        "id": 47,
+        "sektor": "Eğitim",
+        "meslek": "Junior Öğretmen"
+    },
+    {
+        "id": 48,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Veri Analisti"
+    },
+    {
+        "id": 49,
+        "sektor": "Sanat",
+        "meslek": "Kıdemli Animatör"
+    },
+    {
+        "id": 50,
+        "sektor": "Sanat",
+        "meslek": "Baş Grafik Tasarımcı"
+    },
+    {
+        "id": 51,
+        "sektor": "Hukuk",
+        "meslek": "Kıdemli Hakim"
+    },
+    {
+        "id": 52,
+        "sektor": "Medya",
+        "meslek": "Profesyonel Sunucu"
+    },
+    {
+        "id": 53,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Eğitim Koçu"
+    },
+    {
+        "id": 54,
+        "sektor": "Eğitim",
+        "meslek": "Baş Akademisyen"
+    },
+    {
+        "id": 55,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 56,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Hemşire"
+    },
+    {
+        "id": 57,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Eğitim Koçu"
+    },
+    {
+        "id": 58,
+        "sektor": "Hukuk",
+        "meslek": "Uzman Avukat"
+    },
+    {
+        "id": 59,
+        "sektor": "Hukuk",
+        "meslek": "Uzman Avukat"
+    },
+    {
+        "id": 60,
+        "sektor": "Sanat",
+        "meslek": "Uzman Müzisyen"
+    },
+    {
+        "id": 61,
+        "sektor": "Hukuk",
+        "meslek": "Baş Avukat"
+    },
+    {
+        "id": 62,
+        "sektor": "Spor",
+        "meslek": "Baş Futbolcu"
+    },
+    {
+        "id": 63,
+        "sektor": "Eğitim",
+        "meslek": "Junior Akademisyen"
+    },
+    {
+        "id": 64,
+        "sektor": "Teknoloji",
+        "meslek": "Kıdemli Oyun Geliştirici"
+    },
+    {
+        "id": 65,
+        "sektor": "Spor",
+        "meslek": "Baş Futbolcu"
+    },
+    {
+        "id": 66,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Psikolog"
+    },
+    {
+        "id": 67,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Psikolog"
+    },
+    {
+        "id": 68,
+        "sektor": "Medya",
+        "meslek": "Uzman İçerik Üreticisi"
+    },
+    {
+        "id": 69,
+        "sektor": "Medya",
+        "meslek": "Baş Sunucu"
+    },
+    {
+        "id": 70,
+        "sektor": "Spor",
+        "meslek": "Kıdemli Futbolcu"
+    },
+    {
+        "id": 71,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Eğitim Koçu"
+    },
+    {
+        "id": 72,
+        "sektor": "Eğitim",
+        "meslek": "Junior Eğitim Koçu"
+    },
+    {
+        "id": 73,
+        "sektor": "Spor",
+        "meslek": "Uzman Futbolcu"
+    },
+    {
+        "id": 74,
+        "sektor": "Hukuk",
+        "meslek": "Kıdemli Avukat"
+    },
+    {
+        "id": 75,
+        "sektor": "Spor",
+        "meslek": "Profesyonel Futbolcu"
+    },
+    {
+        "id": 76,
+        "sektor": "Medya",
+        "meslek": "Baş Gazeteci"
+    },
+    {
+        "id": 77,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 78,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Hemşire"
+    },
+    {
+        "id": 79,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Polis"
+    },
+    {
+        "id": 80,
+        "sektor": "Hukuk",
+        "meslek": "Junior Hakim"
+    },
+    {
+        "id": 81,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Savcı"
+    },
+    {
+        "id": 82,
+        "sektor": "Teknoloji",
+        "meslek": "Kıdemli Yazılım Geliştirici"
+    },
+    {
+        "id": 83,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Hemşire"
+    },
+    {
+        "id": 84,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel Elektrik Mühendisi"
+    },
+    {
+        "id": 85,
+        "sektor": "Sağlık",
+        "meslek": "Kıdemli Doktor"
+    },
+    {
+        "id": 86,
+        "sektor": "Güvenlik",
+        "meslek": "Profesyonel Güvenlik Uzmanı"
+    },
+    {
+        "id": 87,
+        "sektor": "Spor",
+        "meslek": "Junior Antrenör"
+    },
+    {
+        "id": 88,
+        "sektor": "Hukuk",
+        "meslek": "Kıdemli Hakim"
+    },
+    {
+        "id": 89,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Doktor"
+    },
+    {
+        "id": 90,
+        "sektor": "Mühendislik",
+        "meslek": "Junior İnşaat Mühendisi"
+    },
+    {
+        "id": 91,
+        "sektor": "Hukuk",
+        "meslek": "Kıdemli Savcı"
+    },
+    {
+        "id": 92,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Asker"
+    },
+    {
+        "id": 93,
+        "sektor": "Mühendislik",
+        "meslek": "Junior Elektrik Mühendisi"
+    },
+    {
+        "id": 94,
+        "sektor": "Medya",
+        "meslek": "Baş Sunucu"
+    },
+    {
+        "id": 95,
+        "sektor": "Hukuk",
+        "meslek": "Kıdemli Hakim"
+    },
+    {
+        "id": 96,
+        "sektor": "Güvenlik",
+        "meslek": "Profesyonel Asker"
+    },
+    {
+        "id": 97,
+        "sektor": "Medya",
+        "meslek": "Profesyonel Gazeteci"
+    },
+    {
+        "id": 98,
+        "sektor": "Sanat",
+        "meslek": "Profesyonel Müzisyen"
+    },
+    {
+        "id": 99,
+        "sektor": "Mühendislik",
+        "meslek": "Uzman Makine Mühendisi"
+    },
+    {
+        "id": 100,
+        "sektor": "Finans",
+        "meslek": "Uzman Yatırım Uzmanı"
+    },
+    {
+        "id": 101,
+        "sektor": "Medya",
+        "meslek": "Junior İçerik Üreticisi"
+    },
+    {
+        "id": 102,
+        "sektor": "Mühendislik",
+        "meslek": "Baş Elektrik Mühendisi"
+    },
+    {
+        "id": 103,
+        "sektor": "Sanat",
+        "meslek": "Kıdemli Yazar"
+    },
+    {
+        "id": 104,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Muhasebeci"
+    },
+    {
+        "id": 105,
+        "sektor": "Finans",
+        "meslek": "Kıdemli Muhasebeci"
+    },
+    {
+        "id": 106,
+        "sektor": "Hukuk",
+        "meslek": "Baş Savcı"
+    },
+    {
+        "id": 107,
+        "sektor": "Eğitim",
+        "meslek": "Baş Akademisyen"
+    },
+    {
+        "id": 108,
+        "sektor": "Mühendislik",
+        "meslek": "Baş İnşaat Mühendisi"
+    },
+    {
+        "id": 109,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Hemşire"
+    },
+    {
+        "id": 110,
+        "sektor": "Spor",
+        "meslek": "Baş Basketbolcu"
+    },
+    {
+        "id": 111,
+        "sektor": "Eğitim",
+        "meslek": "Uzman Eğitim Koçu"
+    },
+    {
+        "id": 112,
+        "sektor": "Güvenlik",
+        "meslek": "Profesyonel Güvenlik Uzmanı"
+    },
+    {
+        "id": 113,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Asker"
+    },
+    {
+        "id": 114,
+        "sektor": "Medya",
+        "meslek": "Baş İçerik Üreticisi"
+    },
+    {
+        "id": 115,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Veri Analisti"
+    },
+    {
+        "id": 116,
+        "sektor": "Hukuk",
+        "meslek": "Junior Avukat"
+    },
+    {
+        "id": 117,
+        "sektor": "Sanat",
+        "meslek": "Kıdemli Müzisyen"
+    },
+    {
+        "id": 118,
+        "sektor": "Mühendislik",
+        "meslek": "Kıdemli İnşaat Mühendisi"
+    },
+    {
+        "id": 119,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Oyun Geliştirici"
+    },
+    {
+        "id": 120,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Yazılım Geliştirici"
+    },
+    {
+        "id": 121,
+        "sektor": "Sağlık",
+        "meslek": "Uzman Psikolog"
+    },
+    {
+        "id": 122,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Doktor"
+    },
+    {
+        "id": 123,
+        "sektor": "Spor",
+        "meslek": "Uzman Basketbolcu"
+    },
+    {
+        "id": 124,
+        "sektor": "Teknoloji",
+        "meslek": "Kıdemli Yazılım Geliştirici"
+    },
+    {
+        "id": 125,
+        "sektor": "Teknoloji",
+        "meslek": "Uzman Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 126,
+        "sektor": "Spor",
+        "meslek": "Profesyonel Futbolcu"
+    },
+    {
+        "id": 127,
+        "sektor": "Sağlık",
+        "meslek": "Kıdemli Hemşire"
+    },
+    {
+        "id": 128,
+        "sektor": "Finans",
+        "meslek": "Junior Yatırım Uzmanı"
+    },
+    {
+        "id": 129,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Polis"
+    },
+    {
+        "id": 130,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 131,
+        "sektor": "Spor",
+        "meslek": "Uzman Basketbolcu"
+    },
+    {
+        "id": 132,
+        "sektor": "Eğitim",
+        "meslek": "Junior Eğitim Koçu"
+    },
+    {
+        "id": 133,
+        "sektor": "Sağlık",
+        "meslek": "Junior Hemşire"
+    },
+    {
+        "id": 134,
+        "sektor": "Teknoloji",
+        "meslek": "Baş Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 135,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Akademisyen"
+    },
+    {
+        "id": 136,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Öğretmen"
+    },
+    {
+        "id": 137,
+        "sektor": "Sanat",
+        "meslek": "Profesyonel Animatör"
+    },
+    {
+        "id": 138,
+        "sektor": "Medya",
+        "meslek": "Junior Sunucu"
+    },
+    {
+        "id": 139,
+        "sektor": "Güvenlik",
+        "meslek": "Junior Güvenlik Uzmanı"
+    },
+    {
+        "id": 140,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Psikolog"
+    },
+    {
+        "id": 141,
+        "sektor": "Finans",
+        "meslek": "Baş Bankacı"
+    },
+    {
+        "id": 142,
+        "sektor": "Sağlık",
+        "meslek": "Junior Hemşire"
+    },
+    {
+        "id": 143,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Hakim"
+    },
+    {
+        "id": 144,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Muhasebeci"
+    },
+    {
+        "id": 145,
+        "sektor": "Teknoloji",
+        "meslek": "Kıdemli Yazılım Geliştirici"
+    },
+    {
+        "id": 146,
+        "sektor": "Finans",
+        "meslek": "Baş Muhasebeci"
+    },
+    {
+        "id": 147,
+        "sektor": "Finans",
+        "meslek": "Baş Muhasebeci"
+    },
+    {
+        "id": 148,
+        "sektor": "Sağlık",
+        "meslek": "Kıdemli Hemşire"
+    },
+    {
+        "id": 149,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Asker"
+    },
+    {
+        "id": 150,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Veri Analisti"
+    },
+    {
+        "id": 151,
+        "sektor": "Spor",
+        "meslek": "Profesyonel Antrenör"
+    },
+    {
+        "id": 152,
+        "sektor": "Medya",
+        "meslek": "Baş Sunucu"
+    },
+    {
+        "id": 153,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 154,
+        "sektor": "Eğitim",
+        "meslek": "Baş Akademisyen"
+    },
+    {
+        "id": 155,
+        "sektor": "Mühendislik",
+        "meslek": "Junior Elektrik Mühendisi"
+    },
+    {
+        "id": 156,
+        "sektor": "Finans",
+        "meslek": "Uzman Muhasebeci"
+    },
+    {
+        "id": 157,
+        "sektor": "Eğitim",
+        "meslek": "Baş Öğretmen"
+    },
+    {
+        "id": 158,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Yazılım Geliştirici"
+    },
+    {
+        "id": 159,
+        "sektor": "Sağlık",
+        "meslek": "Uzman Doktor"
+    },
+    {
+        "id": 160,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Öğretmen"
+    },
+    {
+        "id": 161,
+        "sektor": "Eğitim",
+        "meslek": "Junior Eğitim Koçu"
+    },
+    {
+        "id": 162,
+        "sektor": "Sağlık",
+        "meslek": "Baş Hemşire"
+    },
+    {
+        "id": 163,
+        "sektor": "Güvenlik",
+        "meslek": "Junior Asker"
+    },
+    {
+        "id": 164,
+        "sektor": "Güvenlik",
+        "meslek": "Profesyonel Polis"
+    },
+    {
+        "id": 165,
+        "sektor": "Sanat",
+        "meslek": "Profesyonel Yazar"
+    },
+    {
+        "id": 166,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Asker"
+    },
+    {
+        "id": 167,
+        "sektor": "Medya",
+        "meslek": "Junior İçerik Üreticisi"
+    },
+    {
+        "id": 168,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Güvenlik Uzmanı"
+    },
+    {
+        "id": 169,
+        "sektor": "Hukuk",
+        "meslek": "Junior Avukat"
+    },
+    {
+        "id": 170,
+        "sektor": "Medya",
+        "meslek": "Uzman Sunucu"
+    },
+    {
+        "id": 171,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Güvenlik Uzmanı"
+    },
+    {
+        "id": 172,
+        "sektor": "Medya",
+        "meslek": "Baş İçerik Üreticisi"
+    },
+    {
+        "id": 173,
+        "sektor": "Sağlık",
+        "meslek": "Junior Diyetisyen"
+    },
+    {
+        "id": 174,
+        "sektor": "Medya",
+        "meslek": "Profesyonel İçerik Üreticisi"
+    },
+    {
+        "id": 175,
+        "sektor": "Teknoloji",
+        "meslek": "Uzman Veri Analisti"
+    },
+    {
+        "id": 176,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Eğitim Koçu"
+    },
+    {
+        "id": 177,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Asker"
+    },
+    {
+        "id": 178,
+        "sektor": "Sanat",
+        "meslek": "Uzman Müzisyen"
+    },
+    {
+        "id": 179,
+        "sektor": "Hukuk",
+        "meslek": "Junior Savcı"
+    },
+    {
+        "id": 180,
+        "sektor": "Mühendislik",
+        "meslek": "Junior Makine Mühendisi"
+    },
+    {
+        "id": 181,
+        "sektor": "Hukuk",
+        "meslek": "Baş Hakim"
+    },
+    {
+        "id": 182,
+        "sektor": "Hukuk",
+        "meslek": "Baş Avukat"
+    },
+    {
+        "id": 183,
+        "sektor": "Eğitim",
+        "meslek": "Junior Akademisyen"
+    },
+    {
+        "id": 184,
+        "sektor": "Hukuk",
+        "meslek": "Junior Savcı"
+    },
+    {
+        "id": 185,
+        "sektor": "Mühendislik",
+        "meslek": "Junior Makine Mühendisi"
+    },
+    {
+        "id": 186,
+        "sektor": "Sanat",
+        "meslek": "Profesyonel Grafik Tasarımcı"
+    },
+    {
+        "id": 187,
+        "sektor": "Sağlık",
+        "meslek": "Baş Diyetisyen"
+    },
+    {
+        "id": 188,
+        "sektor": "Finans",
+        "meslek": "Junior Yatırım Uzmanı"
+    },
+    {
+        "id": 189,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Veri Analisti"
+    },
+    {
+        "id": 190,
+        "sektor": "Medya",
+        "meslek": "Profesyonel İçerik Üreticisi"
+    },
+    {
+        "id": 191,
+        "sektor": "Sağlık",
+        "meslek": "Baş Diyetisyen"
+    },
+    {
+        "id": 192,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 193,
+        "sektor": "Eğitim",
+        "meslek": "Baş Öğretmen"
+    },
+    {
+        "id": 194,
+        "sektor": "Medya",
+        "meslek": "Junior İçerik Üreticisi"
+    },
+    {
+        "id": 195,
+        "sektor": "Finans",
+        "meslek": "Uzman Muhasebeci"
+    },
+    {
+        "id": 196,
+        "sektor": "Eğitim",
+        "meslek": "Junior Akademisyen"
+    },
+    {
+        "id": 197,
+        "sektor": "Eğitim",
+        "meslek": "Uzman Akademisyen"
+    },
+    {
+        "id": 198,
+        "sektor": "Teknoloji",
+        "meslek": "Baş Yazılım Geliştirici"
+    },
+    {
+        "id": 199,
+        "sektor": "Sağlık",
+        "meslek": "Junior Psikolog"
+    },
+    {
+        "id": 200,
+        "sektor": "Sanat",
+        "meslek": "Baş Yazar"
+    },
+    {
+        "id": 201,
+        "sektor": "Teknoloji",
+        "meslek": "Uzman Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 202,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Polis"
+    },
+    {
+        "id": 203,
+        "sektor": "Eğitim",
+        "meslek": "Baş Akademisyen"
+    },
+    {
+        "id": 204,
+        "sektor": "Hukuk",
+        "meslek": "Kıdemli Savcı"
+    },
+    {
+        "id": 205,
+        "sektor": "Spor",
+        "meslek": "Junior Futbolcu"
+    },
+    {
+        "id": 206,
+        "sektor": "Medya",
+        "meslek": "Junior Gazeteci"
+    },
+    {
+        "id": 207,
+        "sektor": "Güvenlik",
+        "meslek": "Profesyonel Asker"
+    },
+    {
+        "id": 208,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Yazılım Geliştirici"
+    },
+    {
+        "id": 209,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Asker"
+    },
+    {
+        "id": 210,
+        "sektor": "Güvenlik",
+        "meslek": "Junior Güvenlik Uzmanı"
+    },
+    {
+        "id": 211,
+        "sektor": "Finans",
+        "meslek": "Baş Yatırım Uzmanı"
+    },
+    {
+        "id": 212,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Akademisyen"
+    },
+    {
+        "id": 213,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Savcı"
+    },
+    {
+        "id": 214,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Öğretmen"
+    },
+    {
+        "id": 215,
+        "sektor": "Medya",
+        "meslek": "Kıdemli Sunucu"
+    },
+    {
+        "id": 216,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Yazılım Geliştirici"
+    },
+    {
+        "id": 217,
+        "sektor": "Teknoloji",
+        "meslek": "Uzman Veri Analisti"
+    },
+    {
+        "id": 218,
+        "sektor": "Medya",
+        "meslek": "Kıdemli Sunucu"
+    },
+    {
+        "id": 219,
+        "sektor": "Finans",
+        "meslek": "Baş Yatırım Uzmanı"
+    },
+    {
+        "id": 220,
+        "sektor": "Sanat",
+        "meslek": "Kıdemli Grafik Tasarımcı"
+    },
+    {
+        "id": 221,
+        "sektor": "Finans",
+        "meslek": "Junior Yatırım Uzmanı"
+    },
+    {
+        "id": 222,
+        "sektor": "Teknoloji",
+        "meslek": "Uzman Yazılım Geliştirici"
+    },
+    {
+        "id": 223,
+        "sektor": "Teknoloji",
+        "meslek": "Baş Yazılım Geliştirici"
+    },
+    {
+        "id": 224,
+        "sektor": "Finans",
+        "meslek": "Uzman Yatırım Uzmanı"
+    },
+    {
+        "id": 225,
+        "sektor": "Finans",
+        "meslek": "Junior Muhasebeci"
+    },
+    {
+        "id": 226,
+        "sektor": "Hukuk",
+        "meslek": "Junior Hakim"
+    },
+    {
+        "id": 227,
+        "sektor": "Eğitim",
+        "meslek": "Junior Akademisyen"
+    },
+    {
+        "id": 228,
+        "sektor": "Sanat",
+        "meslek": "Uzman Yazar"
+    },
+    {
+        "id": 229,
+        "sektor": "Spor",
+        "meslek": "Junior Futbolcu"
+    },
+    {
+        "id": 230,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Savcı"
+    },
+    {
+        "id": 231,
+        "sektor": "Sanat",
+        "meslek": "Kıdemli Grafik Tasarımcı"
+    },
+    {
+        "id": 232,
+        "sektor": "Eğitim",
+        "meslek": "Uzman Akademisyen"
+    },
+    {
+        "id": 233,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Veri Analisti"
+    },
+    {
+        "id": 234,
+        "sektor": "Eğitim",
+        "meslek": "Baş Öğretmen"
+    },
+    {
+        "id": 235,
+        "sektor": "Medya",
+        "meslek": "Baş Gazeteci"
+    },
+    {
+        "id": 236,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Öğretmen"
+    },
+    {
+        "id": 237,
+        "sektor": "Spor",
+        "meslek": "Baş Futbolcu"
+    },
+    {
+        "id": 238,
+        "sektor": "Sanat",
+        "meslek": "Kıdemli Yazar"
+    },
+    {
+        "id": 239,
+        "sektor": "Finans",
+        "meslek": "Uzman Muhasebeci"
+    },
+    {
+        "id": 240,
+        "sektor": "Sanat",
+        "meslek": "Uzman Grafik Tasarımcı"
+    },
+    {
+        "id": 241,
+        "sektor": "Sağlık",
+        "meslek": "Kıdemli Hemşire"
+    },
+    {
+        "id": 242,
+        "sektor": "Sağlık",
+        "meslek": "Kıdemli Hemşire"
+    },
+    {
+        "id": 243,
+        "sektor": "Medya",
+        "meslek": "Uzman İçerik Üreticisi"
+    },
+    {
+        "id": 244,
+        "sektor": "Finans",
+        "meslek": "Junior Muhasebeci"
+    },
+    {
+        "id": 245,
+        "sektor": "Medya",
+        "meslek": "Kıdemli İçerik Üreticisi"
+    },
+    {
+        "id": 246,
+        "sektor": "Sanat",
+        "meslek": "Baş Müzisyen"
+    },
+    {
+        "id": 247,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Yazılım Geliştirici"
+    },
+    {
+        "id": 248,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Yazılım Geliştirici"
+    },
+    {
+        "id": 249,
+        "sektor": "Finans",
+        "meslek": "Baş Muhasebeci"
+    },
+    {
+        "id": 250,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Avukat"
+    },
+    {
+        "id": 251,
+        "sektor": "Sağlık",
+        "meslek": "Uzman Psikolog"
+    },
+    {
+        "id": 252,
+        "sektor": "Medya",
+        "meslek": "Junior İçerik Üreticisi"
+    },
+    {
+        "id": 253,
+        "sektor": "Spor",
+        "meslek": "Junior Basketbolcu"
+    },
+    {
+        "id": 254,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Yazılım Geliştirici"
+    },
+    {
+        "id": 255,
+        "sektor": "Sanat",
+        "meslek": "Profesyonel Müzisyen"
+    },
+    {
+        "id": 256,
+        "sektor": "Mühendislik",
+        "meslek": "Uzman Makine Mühendisi"
+    },
+    {
+        "id": 257,
+        "sektor": "Eğitim",
+        "meslek": "Junior Öğretmen"
+    },
+    {
+        "id": 258,
+        "sektor": "Hukuk",
+        "meslek": "Junior Savcı"
+    },
+    {
+        "id": 259,
+        "sektor": "Hukuk",
+        "meslek": "Kıdemli Savcı"
+    },
+    {
+        "id": 260,
+        "sektor": "Sanat",
+        "meslek": "Baş Yazar"
+    },
+    {
+        "id": 261,
+        "sektor": "Medya",
+        "meslek": "Baş Sunucu"
+    },
+    {
+        "id": 262,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Güvenlik Uzmanı"
+    },
+    {
+        "id": 263,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Asker"
+    },
+    {
+        "id": 264,
+        "sektor": "Eğitim",
+        "meslek": "Junior Eğitim Koçu"
+    },
+    {
+        "id": 265,
+        "sektor": "Teknoloji",
+        "meslek": "Uzman Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 266,
+        "sektor": "Medya",
+        "meslek": "Kıdemli İçerik Üreticisi"
+    },
+    {
+        "id": 267,
+        "sektor": "Eğitim",
+        "meslek": "Baş Öğretmen"
+    },
+    {
+        "id": 268,
+        "sektor": "Medya",
+        "meslek": "Profesyonel İçerik Üreticisi"
+    },
+    {
+        "id": 269,
+        "sektor": "Spor",
+        "meslek": "Uzman Futbolcu"
+    },
+    {
+        "id": 270,
+        "sektor": "Spor",
+        "meslek": "Kıdemli Futbolcu"
+    },
+    {
+        "id": 271,
+        "sektor": "Spor",
+        "meslek": "Baş Basketbolcu"
+    },
+    {
+        "id": 272,
+        "sektor": "Sağlık",
+        "meslek": "Kıdemli Psikolog"
+    },
+    {
+        "id": 273,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel Elektrik Mühendisi"
+    },
+    {
+        "id": 274,
+        "sektor": "Güvenlik",
+        "meslek": "Junior Polis"
+    },
+    {
+        "id": 275,
+        "sektor": "Finans",
+        "meslek": "Uzman Bankacı"
+    },
+    {
+        "id": 276,
+        "sektor": "Finans",
+        "meslek": "Junior Yatırım Uzmanı"
+    },
+    {
+        "id": 277,
+        "sektor": "Sanat",
+        "meslek": "Baş Grafik Tasarımcı"
+    },
+    {
+        "id": 278,
+        "sektor": "Medya",
+        "meslek": "Baş İçerik Üreticisi"
+    },
+    {
+        "id": 279,
+        "sektor": "Sanat",
+        "meslek": "Junior Grafik Tasarımcı"
+    },
+    {
+        "id": 280,
+        "sektor": "Sağlık",
+        "meslek": "Baş Doktor"
+    },
+    {
+        "id": 281,
+        "sektor": "Finans",
+        "meslek": "Junior Muhasebeci"
+    },
+    {
+        "id": 282,
+        "sektor": "Medya",
+        "meslek": "Profesyonel Gazeteci"
+    },
+    {
+        "id": 283,
+        "sektor": "Hukuk",
+        "meslek": "Uzman Avukat"
+    },
+    {
+        "id": 284,
+        "sektor": "Medya",
+        "meslek": "Profesyonel Gazeteci"
+    },
+    {
+        "id": 285,
+        "sektor": "Teknoloji",
+        "meslek": "Baş Yazılım Geliştirici"
+    },
+    {
+        "id": 286,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Akademisyen"
+    },
+    {
+        "id": 287,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Veri Analisti"
+    },
+    {
+        "id": 288,
+        "sektor": "Sağlık",
+        "meslek": "Uzman Diyetisyen"
+    },
+    {
+        "id": 289,
+        "sektor": "Medya",
+        "meslek": "Kıdemli Sunucu"
+    },
+    {
+        "id": 290,
+        "sektor": "Teknoloji",
+        "meslek": "Kıdemli Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 291,
+        "sektor": "Sağlık",
+        "meslek": "Uzman Doktor"
+    },
+    {
+        "id": 292,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Yazılım Geliştirici"
+    },
+    {
+        "id": 293,
+        "sektor": "Güvenlik",
+        "meslek": "Baş Güvenlik Uzmanı"
+    },
+    {
+        "id": 294,
+        "sektor": "Hukuk",
+        "meslek": "Baş Savcı"
+    },
+    {
+        "id": 295,
+        "sektor": "Spor",
+        "meslek": "Uzman Futbolcu"
+    },
+    {
+        "id": 296,
+        "sektor": "Medya",
+        "meslek": "Kıdemli İçerik Üreticisi"
+    },
+    {
+        "id": 297,
+        "sektor": "Finans",
+        "meslek": "Uzman Bankacı"
+    },
+    {
+        "id": 298,
+        "sektor": "Sağlık",
+        "meslek": "Junior Psikolog"
+    },
+    {
+        "id": 299,
+        "sektor": "Spor",
+        "meslek": "Kıdemli Basketbolcu"
+    },
+    {
+        "id": 300,
+        "sektor": "Eğitim",
+        "meslek": "Uzman Öğretmen"
+    },
+    {
+        "id": 301,
+        "sektor": "Finans",
+        "meslek": "Baş Bankacı"
+    },
+    {
+        "id": 302,
+        "sektor": "Sağlık",
+        "meslek": "Uzman Hemşire"
+    },
+    {
+        "id": 303,
+        "sektor": "Sanat",
+        "meslek": "Uzman Animatör"
+    },
+    {
+        "id": 304,
+        "sektor": "Spor",
+        "meslek": "Baş Futbolcu"
+    },
+    {
+        "id": 305,
+        "sektor": "Teknoloji",
+        "meslek": "Kıdemli Oyun Geliştirici"
+    },
+    {
+        "id": 306,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Eğitim Koçu"
+    },
+    {
+        "id": 307,
+        "sektor": "Sağlık",
+        "meslek": "Uzman Hemşire"
+    },
+    {
+        "id": 308,
+        "sektor": "Eğitim",
+        "meslek": "Uzman Eğitim Koçu"
+    },
+    {
+        "id": 309,
+        "sektor": "Güvenlik",
+        "meslek": "Profesyonel Güvenlik Uzmanı"
+    },
+    {
+        "id": 310,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Hakim"
+    },
+    {
+        "id": 311,
+        "sektor": "Sağlık",
+        "meslek": "Baş Doktor"
+    },
+    {
+        "id": 312,
+        "sektor": "Medya",
+        "meslek": "Baş İçerik Üreticisi"
+    },
+    {
+        "id": 313,
+        "sektor": "Sağlık",
+        "meslek": "Uzman Psikolog"
+    },
+    {
+        "id": 314,
+        "sektor": "Medya",
+        "meslek": "Junior Gazeteci"
+    },
+    {
+        "id": 315,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Oyun Geliştirici"
+    },
+    {
+        "id": 316,
+        "sektor": "Sağlık",
+        "meslek": "Junior Hemşire"
+    },
+    {
+        "id": 317,
+        "sektor": "Sağlık",
+        "meslek": "Junior Doktor"
+    },
+    {
+        "id": 318,
+        "sektor": "Eğitim",
+        "meslek": "Baş Öğretmen"
+    },
+    {
+        "id": 319,
+        "sektor": "Sanat",
+        "meslek": "Uzman Müzisyen"
+    },
+    {
+        "id": 320,
+        "sektor": "Teknoloji",
+        "meslek": "Kıdemli Veri Analisti"
+    },
+    {
+        "id": 321,
+        "sektor": "Finans",
+        "meslek": "Junior Bankacı"
+    },
+    {
+        "id": 322,
+        "sektor": "Spor",
+        "meslek": "Uzman Futbolcu"
+    },
+    {
+        "id": 323,
+        "sektor": "Medya",
+        "meslek": "Profesyonel Sunucu"
+    },
+    {
+        "id": 324,
+        "sektor": "Güvenlik",
+        "meslek": "Junior Güvenlik Uzmanı"
+    },
+    {
+        "id": 325,
+        "sektor": "Finans",
+        "meslek": "Baş Yatırım Uzmanı"
+    },
+    {
+        "id": 326,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel İnşaat Mühendisi"
+    },
+    {
+        "id": 327,
+        "sektor": "Eğitim",
+        "meslek": "Junior Öğretmen"
+    },
+    {
+        "id": 328,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Akademisyen"
+    },
+    {
+        "id": 329,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Avukat"
+    },
+    {
+        "id": 330,
+        "sektor": "Güvenlik",
+        "meslek": "Baş Polis"
+    },
+    {
+        "id": 331,
+        "sektor": "Güvenlik",
+        "meslek": "Baş Güvenlik Uzmanı"
+    },
+    {
+        "id": 332,
+        "sektor": "Sağlık",
+        "meslek": "Kıdemli Hemşire"
+    },
+    {
+        "id": 333,
+        "sektor": "Medya",
+        "meslek": "Uzman İçerik Üreticisi"
+    },
+    {
+        "id": 334,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Akademisyen"
+    },
+    {
+        "id": 335,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Akademisyen"
+    },
+    {
+        "id": 336,
+        "sektor": "Sanat",
+        "meslek": "Uzman Müzisyen"
+    },
+    {
+        "id": 337,
+        "sektor": "Medya",
+        "meslek": "Junior Gazeteci"
+    },
+    {
+        "id": 338,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Oyun Geliştirici"
+    },
+    {
+        "id": 339,
+        "sektor": "Sanat",
+        "meslek": "Junior Yazar"
+    },
+    {
+        "id": 340,
+        "sektor": "Güvenlik",
+        "meslek": "Junior Güvenlik Uzmanı"
+    },
+    {
+        "id": 341,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Asker"
+    },
+    {
+        "id": 342,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Yatırım Uzmanı"
+    },
+    {
+        "id": 343,
+        "sektor": "Teknoloji",
+        "meslek": "Uzman Oyun Geliştirici"
+    },
+    {
+        "id": 344,
+        "sektor": "Sanat",
+        "meslek": "Kıdemli Grafik Tasarımcı"
+    },
+    {
+        "id": 345,
+        "sektor": "Medya",
+        "meslek": "Uzman Sunucu"
+    },
+    {
+        "id": 346,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Eğitim Koçu"
+    },
+    {
+        "id": 347,
+        "sektor": "Teknoloji",
+        "meslek": "Baş Veri Analisti"
+    },
+    {
+        "id": 348,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel Elektrik Mühendisi"
+    },
+    {
+        "id": 349,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Veri Analisti"
+    },
+    {
+        "id": 350,
+        "sektor": "Finans",
+        "meslek": "Uzman Bankacı"
+    },
+    {
+        "id": 351,
+        "sektor": "Finans",
+        "meslek": "Baş Bankacı"
+    },
+    {
+        "id": 352,
+        "sektor": "Sanat",
+        "meslek": "Uzman Animatör"
+    },
+    {
+        "id": 353,
+        "sektor": "Finans",
+        "meslek": "Uzman Muhasebeci"
+    },
+    {
+        "id": 354,
+        "sektor": "Sağlık",
+        "meslek": "Junior Doktor"
+    },
+    {
+        "id": 355,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Diyetisyen"
+    },
+    {
+        "id": 356,
+        "sektor": "Sanat",
+        "meslek": "Profesyonel Müzisyen"
+    },
+    {
+        "id": 357,
+        "sektor": "Medya",
+        "meslek": "Baş Gazeteci"
+    },
+    {
+        "id": 358,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Hemşire"
+    },
+    {
+        "id": 359,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Asker"
+    },
+    {
+        "id": 360,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Yatırım Uzmanı"
+    },
+    {
+        "id": 361,
+        "sektor": "Sağlık",
+        "meslek": "Kıdemli Hemşire"
+    },
+    {
+        "id": 362,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Eğitim Koçu"
+    },
+    {
+        "id": 363,
+        "sektor": "Eğitim",
+        "meslek": "Junior Öğretmen"
+    },
+    {
+        "id": 364,
+        "sektor": "Mühendislik",
+        "meslek": "Junior İnşaat Mühendisi"
+    },
+    {
+        "id": 365,
+        "sektor": "Medya",
+        "meslek": "Junior Gazeteci"
+    },
+    {
+        "id": 366,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Yatırım Uzmanı"
+    },
+    {
+        "id": 367,
+        "sektor": "Finans",
+        "meslek": "Junior Muhasebeci"
+    },
+    {
+        "id": 368,
+        "sektor": "Medya",
+        "meslek": "Baş Gazeteci"
+    },
+    {
+        "id": 369,
+        "sektor": "Sanat",
+        "meslek": "Profesyonel Yazar"
+    },
+    {
+        "id": 370,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Akademisyen"
+    },
+    {
+        "id": 371,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Akademisyen"
+    },
+    {
+        "id": 372,
+        "sektor": "Spor",
+        "meslek": "Kıdemli Futbolcu"
+    },
+    {
+        "id": 373,
+        "sektor": "Medya",
+        "meslek": "Junior Gazeteci"
+    },
+    {
+        "id": 374,
+        "sektor": "Sanat",
+        "meslek": "Profesyonel Yazar"
+    },
+    {
+        "id": 375,
+        "sektor": "Spor",
+        "meslek": "Profesyonel Antrenör"
+    },
+    {
+        "id": 376,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Doktor"
+    },
+    {
+        "id": 377,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Akademisyen"
+    },
+    {
+        "id": 378,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Bankacı"
+    },
+    {
+        "id": 379,
+        "sektor": "Finans",
+        "meslek": "Uzman Muhasebeci"
+    },
+    {
+        "id": 380,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 381,
+        "sektor": "Finans",
+        "meslek": "Uzman Muhasebeci"
+    },
+    {
+        "id": 382,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Yazılım Geliştirici"
+    },
+    {
+        "id": 383,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Asker"
+    },
+    {
+        "id": 384,
+        "sektor": "Spor",
+        "meslek": "Baş Antrenör"
+    },
+    {
+        "id": 385,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Öğretmen"
+    },
+    {
+        "id": 386,
+        "sektor": "Medya",
+        "meslek": "Uzman Gazeteci"
+    },
+    {
+        "id": 387,
+        "sektor": "Medya",
+        "meslek": "Baş Gazeteci"
+    },
+    {
+        "id": 388,
+        "sektor": "Sağlık",
+        "meslek": "Junior Doktor"
+    },
+    {
+        "id": 389,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Yatırım Uzmanı"
+    },
+    {
+        "id": 390,
+        "sektor": "Sanat",
+        "meslek": "Junior Yazar"
+    },
+    {
+        "id": 391,
+        "sektor": "Spor",
+        "meslek": "Kıdemli Futbolcu"
+    },
+    {
+        "id": 392,
+        "sektor": "Medya",
+        "meslek": "Uzman İçerik Üreticisi"
+    },
+    {
+        "id": 393,
+        "sektor": "Sağlık",
+        "meslek": "Junior Doktor"
+    },
+    {
+        "id": 394,
+        "sektor": "Sağlık",
+        "meslek": "Kıdemli Diyetisyen"
+    },
+    {
+        "id": 395,
+        "sektor": "Spor",
+        "meslek": "Kıdemli Basketbolcu"
+    },
+    {
+        "id": 396,
+        "sektor": "Mühendislik",
+        "meslek": "Kıdemli İnşaat Mühendisi"
+    },
+    {
+        "id": 397,
+        "sektor": "Hukuk",
+        "meslek": "Junior Avukat"
+    },
+    {
+        "id": 398,
+        "sektor": "Sağlık",
+        "meslek": "Junior Doktor"
+    },
+    {
+        "id": 399,
+        "sektor": "Sağlık",
+        "meslek": "Junior Doktor"
+    },
+    {
+        "id": 400,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel Elektrik Mühendisi"
+    },
+    {
+        "id": 401,
+        "sektor": "Medya",
+        "meslek": "Uzman Sunucu"
+    },
+    {
+        "id": 402,
+        "sektor": "Teknoloji",
+        "meslek": "Baş Oyun Geliştirici"
+    },
+    {
+        "id": 403,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Diyetisyen"
+    },
+    {
+        "id": 404,
+        "sektor": "Medya",
+        "meslek": "Junior Gazeteci"
+    },
+    {
+        "id": 405,
+        "sektor": "Medya",
+        "meslek": "Uzman İçerik Üreticisi"
+    },
+    {
+        "id": 406,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 407,
+        "sektor": "Finans",
+        "meslek": "Uzman Bankacı"
+    },
+    {
+        "id": 408,
+        "sektor": "Spor",
+        "meslek": "Junior Futbolcu"
+    },
+    {
+        "id": 409,
+        "sektor": "Spor",
+        "meslek": "Kıdemli Antrenör"
+    },
+    {
+        "id": 410,
+        "sektor": "Spor",
+        "meslek": "Junior Basketbolcu"
+    },
+    {
+        "id": 411,
+        "sektor": "Finans",
+        "meslek": "Baş Bankacı"
+    },
+    {
+        "id": 412,
+        "sektor": "Spor",
+        "meslek": "Baş Basketbolcu"
+    },
+    {
+        "id": 413,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Öğretmen"
+    },
+    {
+        "id": 414,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Bankacı"
+    },
+    {
+        "id": 415,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Oyun Geliştirici"
+    },
+    {
+        "id": 416,
+        "sektor": "Eğitim",
+        "meslek": "Uzman Akademisyen"
+    },
+    {
+        "id": 417,
+        "sektor": "Finans",
+        "meslek": "Uzman Bankacı"
+    },
+    {
+        "id": 418,
+        "sektor": "Hukuk",
+        "meslek": "Kıdemli Hakim"
+    },
+    {
+        "id": 419,
+        "sektor": "Hukuk",
+        "meslek": "Baş Hakim"
+    },
+    {
+        "id": 420,
+        "sektor": "Teknoloji",
+        "meslek": "Kıdemli Oyun Geliştirici"
+    },
+    {
+        "id": 421,
+        "sektor": "Mühendislik",
+        "meslek": "Kıdemli İnşaat Mühendisi"
+    },
+    {
+        "id": 422,
+        "sektor": "Medya",
+        "meslek": "Junior Sunucu"
+    },
+    {
+        "id": 423,
+        "sektor": "Finans",
+        "meslek": "Kıdemli Bankacı"
+    },
+    {
+        "id": 424,
+        "sektor": "Sağlık",
+        "meslek": "Junior Doktor"
+    },
+    {
+        "id": 425,
+        "sektor": "Spor",
+        "meslek": "Profesyonel Basketbolcu"
+    },
+    {
+        "id": 426,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Yatırım Uzmanı"
+    },
+    {
+        "id": 427,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Veri Analisti"
+    },
+    {
+        "id": 428,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Akademisyen"
+    },
+    {
+        "id": 429,
+        "sektor": "Finans",
+        "meslek": "Uzman Yatırım Uzmanı"
+    },
+    {
+        "id": 430,
+        "sektor": "Hukuk",
+        "meslek": "Baş Savcı"
+    },
+    {
+        "id": 431,
+        "sektor": "Sanat",
+        "meslek": "Kıdemli Grafik Tasarımcı"
+    },
+    {
+        "id": 432,
+        "sektor": "Mühendislik",
+        "meslek": "Uzman İnşaat Mühendisi"
+    },
+    {
+        "id": 433,
+        "sektor": "Eğitim",
+        "meslek": "Uzman Eğitim Koçu"
+    },
+    {
+        "id": 434,
+        "sektor": "Mühendislik",
+        "meslek": "Kıdemli Makine Mühendisi"
+    },
+    {
+        "id": 435,
+        "sektor": "Spor",
+        "meslek": "Kıdemli Basketbolcu"
+    },
+    {
+        "id": 436,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 437,
+        "sektor": "Spor",
+        "meslek": "Uzman Antrenör"
+    },
+    {
+        "id": 438,
+        "sektor": "Medya",
+        "meslek": "Baş Gazeteci"
+    },
+    {
+        "id": 439,
+        "sektor": "Sanat",
+        "meslek": "Profesyonel Yazar"
+    },
+    {
+        "id": 440,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 441,
+        "sektor": "Medya",
+        "meslek": "Junior Gazeteci"
+    },
+    {
+        "id": 442,
+        "sektor": "Hukuk",
+        "meslek": "Uzman Savcı"
+    },
+    {
+        "id": 443,
+        "sektor": "Sanat",
+        "meslek": "Kıdemli Animatör"
+    },
+    {
+        "id": 444,
+        "sektor": "Güvenlik",
+        "meslek": "Profesyonel Asker"
+    },
+    {
+        "id": 445,
+        "sektor": "Sanat",
+        "meslek": "Kıdemli Animatör"
+    },
+    {
+        "id": 446,
+        "sektor": "Hukuk",
+        "meslek": "Uzman Hakim"
+    },
+    {
+        "id": 447,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Öğretmen"
+    },
+    {
+        "id": 448,
+        "sektor": "Sanat",
+        "meslek": "Profesyonel Müzisyen"
+    },
+    {
+        "id": 449,
+        "sektor": "Mühendislik",
+        "meslek": "Uzman İnşaat Mühendisi"
+    },
+    {
+        "id": 450,
+        "sektor": "Sağlık",
+        "meslek": "Baş Hemşire"
+    },
+    {
+        "id": 451,
+        "sektor": "Mühendislik",
+        "meslek": "Uzman Elektrik Mühendisi"
+    },
+    {
+        "id": 452,
+        "sektor": "Mühendislik",
+        "meslek": "Baş İnşaat Mühendisi"
+    },
+    {
+        "id": 453,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Yazılım Geliştirici"
+    },
+    {
+        "id": 454,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Polis"
+    },
+    {
+        "id": 455,
+        "sektor": "Güvenlik",
+        "meslek": "Profesyonel Güvenlik Uzmanı"
+    },
+    {
+        "id": 456,
+        "sektor": "Eğitim",
+        "meslek": "Uzman Akademisyen"
+    },
+    {
+        "id": 457,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel İnşaat Mühendisi"
+    },
+    {
+        "id": 458,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Asker"
+    },
+    {
+        "id": 459,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Muhasebeci"
+    },
+    {
+        "id": 460,
+        "sektor": "Medya",
+        "meslek": "Profesyonel Sunucu"
+    },
+    {
+        "id": 461,
+        "sektor": "Sanat",
+        "meslek": "Baş Yazar"
+    },
+    {
+        "id": 462,
+        "sektor": "Spor",
+        "meslek": "Kıdemli Antrenör"
+    },
+    {
+        "id": 463,
+        "sektor": "Finans",
+        "meslek": "Kıdemli Bankacı"
+    },
+    {
+        "id": 464,
+        "sektor": "Finans",
+        "meslek": "Junior Bankacı"
+    },
+    {
+        "id": 465,
+        "sektor": "Finans",
+        "meslek": "Junior Yatırım Uzmanı"
+    },
+    {
+        "id": 466,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Yazılım Geliştirici"
+    },
+    {
+        "id": 467,
+        "sektor": "Hukuk",
+        "meslek": "Junior Hakim"
+    },
+    {
+        "id": 468,
+        "sektor": "Eğitim",
+        "meslek": "Baş Öğretmen"
+    },
+    {
+        "id": 469,
+        "sektor": "Mühendislik",
+        "meslek": "Junior Makine Mühendisi"
+    },
+    {
+        "id": 470,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Diyetisyen"
+    },
+    {
+        "id": 471,
+        "sektor": "Spor",
+        "meslek": "Kıdemli Basketbolcu"
+    },
+    {
+        "id": 472,
+        "sektor": "Eğitim",
+        "meslek": "Junior Akademisyen"
+    },
+    {
+        "id": 473,
+        "sektor": "Medya",
+        "meslek": "Profesyonel İçerik Üreticisi"
+    },
+    {
+        "id": 474,
+        "sektor": "Spor",
+        "meslek": "Junior Futbolcu"
+    },
+    {
+        "id": 475,
+        "sektor": "Hukuk",
+        "meslek": "Baş Avukat"
+    },
+    {
+        "id": 476,
+        "sektor": "Spor",
+        "meslek": "Junior Antrenör"
+    },
+    {
+        "id": 477,
+        "sektor": "Medya",
+        "meslek": "Junior İçerik Üreticisi"
+    },
+    {
+        "id": 478,
+        "sektor": "Medya",
+        "meslek": "Junior Sunucu"
+    },
+    {
+        "id": 479,
+        "sektor": "Mühendislik",
+        "meslek": "Junior İnşaat Mühendisi"
+    },
+    {
+        "id": 480,
+        "sektor": "Sağlık",
+        "meslek": "Junior Psikolog"
+    },
+    {
+        "id": 481,
+        "sektor": "Finans",
+        "meslek": "Kıdemli Bankacı"
+    },
+    {
+        "id": 482,
+        "sektor": "Mühendislik",
+        "meslek": "Uzman İnşaat Mühendisi"
+    },
+    {
+        "id": 483,
+        "sektor": "Spor",
+        "meslek": "Baş Futbolcu"
+    },
+    {
+        "id": 484,
+        "sektor": "Spor",
+        "meslek": "Uzman Basketbolcu"
+    },
+    {
+        "id": 485,
+        "sektor": "Finans",
+        "meslek": "Baş Muhasebeci"
+    },
+    {
+        "id": 486,
+        "sektor": "Sanat",
+        "meslek": "Uzman Grafik Tasarımcı"
+    },
+    {
+        "id": 487,
+        "sektor": "Güvenlik",
+        "meslek": "Junior Güvenlik Uzmanı"
+    },
+    {
+        "id": 488,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 489,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Akademisyen"
+    },
+    {
+        "id": 490,
+        "sektor": "Teknoloji",
+        "meslek": "Baş Yazılım Geliştirici"
+    },
+    {
+        "id": 491,
+        "sektor": "Medya",
+        "meslek": "Uzman İçerik Üreticisi"
+    },
+    {
+        "id": 492,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Asker"
+    },
+    {
+        "id": 493,
+        "sektor": "Güvenlik",
+        "meslek": "Baş Asker"
+    },
+    {
+        "id": 494,
+        "sektor": "Finans",
+        "meslek": "Kıdemli Bankacı"
+    },
+    {
+        "id": 495,
+        "sektor": "Mühendislik",
+        "meslek": "Uzman Makine Mühendisi"
+    },
+    {
+        "id": 496,
+        "sektor": "Finans",
+        "meslek": "Kıdemli Muhasebeci"
+    },
+    {
+        "id": 497,
+        "sektor": "Spor",
+        "meslek": "Baş Futbolcu"
+    },
+    {
+        "id": 498,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Hakim"
+    },
+    {
+        "id": 499,
+        "sektor": "Sanat",
+        "meslek": "Junior Animatör"
+    },
+    {
+        "id": 500,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 501,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Yatırım Uzmanı"
+    },
+    {
+        "id": 502,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel İnşaat Mühendisi"
+    },
+    {
+        "id": 503,
+        "sektor": "Finans",
+        "meslek": "Uzman Bankacı"
+    },
+    {
+        "id": 504,
+        "sektor": "Sanat",
+        "meslek": "Uzman Animatör"
+    },
+    {
+        "id": 505,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Savcı"
+    },
+    {
+        "id": 506,
+        "sektor": "Finans",
+        "meslek": "Uzman Muhasebeci"
+    },
+    {
+        "id": 507,
+        "sektor": "Hukuk",
+        "meslek": "Junior Hakim"
+    },
+    {
+        "id": 508,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Asker"
+    },
+    {
+        "id": 509,
+        "sektor": "Eğitim",
+        "meslek": "Uzman Öğretmen"
+    },
+    {
+        "id": 510,
+        "sektor": "Sağlık",
+        "meslek": "Kıdemli Hemşire"
+    },
+    {
+        "id": 511,
+        "sektor": "Sağlık",
+        "meslek": "Junior Hemşire"
+    },
+    {
+        "id": 512,
+        "sektor": "Teknoloji",
+        "meslek": "Kıdemli Oyun Geliştirici"
+    },
+    {
+        "id": 513,
+        "sektor": "Spor",
+        "meslek": "Kıdemli Basketbolcu"
+    },
+    {
+        "id": 514,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Yatırım Uzmanı"
+    },
+    {
+        "id": 515,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel Elektrik Mühendisi"
+    },
+    {
+        "id": 516,
+        "sektor": "Eğitim",
+        "meslek": "Baş Eğitim Koçu"
+    },
+    {
+        "id": 517,
+        "sektor": "Spor",
+        "meslek": "Baş Antrenör"
+    },
+    {
+        "id": 518,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Polis"
+    },
+    {
+        "id": 519,
+        "sektor": "Spor",
+        "meslek": "Uzman Futbolcu"
+    },
+    {
+        "id": 520,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Savcı"
+    },
+    {
+        "id": 521,
+        "sektor": "Hukuk",
+        "meslek": "Baş Hakim"
+    },
+    {
+        "id": 522,
+        "sektor": "Sanat",
+        "meslek": "Kıdemli Yazar"
+    },
+    {
+        "id": 523,
+        "sektor": "Sanat",
+        "meslek": "Profesyonel Grafik Tasarımcı"
+    },
+    {
+        "id": 524,
+        "sektor": "Eğitim",
+        "meslek": "Junior Öğretmen"
+    },
+    {
+        "id": 525,
+        "sektor": "Medya",
+        "meslek": "Kıdemli Sunucu"
+    },
+    {
+        "id": 526,
+        "sektor": "Sağlık",
+        "meslek": "Baş Diyetisyen"
+    },
+    {
+        "id": 527,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Psikolog"
+    },
+    {
+        "id": 528,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel İnşaat Mühendisi"
+    },
+    {
+        "id": 529,
+        "sektor": "Finans",
+        "meslek": "Uzman Bankacı"
+    },
+    {
+        "id": 530,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Veri Analisti"
+    },
+    {
+        "id": 531,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Güvenlik Uzmanı"
+    },
+    {
+        "id": 532,
+        "sektor": "Mühendislik",
+        "meslek": "Baş Elektrik Mühendisi"
+    },
+    {
+        "id": 533,
+        "sektor": "Sağlık",
+        "meslek": "Baş Diyetisyen"
+    },
+    {
+        "id": 534,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Savcı"
+    },
+    {
+        "id": 535,
+        "sektor": "Sanat",
+        "meslek": "Junior Grafik Tasarımcı"
+    },
+    {
+        "id": 536,
+        "sektor": "Spor",
+        "meslek": "Baş Antrenör"
+    },
+    {
+        "id": 537,
+        "sektor": "Spor",
+        "meslek": "Baş Antrenör"
+    },
+    {
+        "id": 538,
+        "sektor": "Teknoloji",
+        "meslek": "Uzman Veri Analisti"
+    },
+    {
+        "id": 539,
+        "sektor": "Hukuk",
+        "meslek": "Uzman Savcı"
+    },
+    {
+        "id": 540,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Güvenlik Uzmanı"
+    },
+    {
+        "id": 541,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Eğitim Koçu"
+    },
+    {
+        "id": 542,
+        "sektor": "Sanat",
+        "meslek": "Uzman Grafik Tasarımcı"
+    },
+    {
+        "id": 543,
+        "sektor": "Finans",
+        "meslek": "Uzman Yatırım Uzmanı"
+    },
+    {
+        "id": 544,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Hakim"
+    },
+    {
+        "id": 545,
+        "sektor": "Medya",
+        "meslek": "Junior Sunucu"
+    },
+    {
+        "id": 546,
+        "sektor": "Eğitim",
+        "meslek": "Junior Akademisyen"
+    },
+    {
+        "id": 547,
+        "sektor": "Eğitim",
+        "meslek": "Uzman Eğitim Koçu"
+    },
+    {
+        "id": 548,
+        "sektor": "Güvenlik",
+        "meslek": "Junior Asker"
+    },
+    {
+        "id": 549,
+        "sektor": "Sağlık",
+        "meslek": "Kıdemli Doktor"
+    },
+    {
+        "id": 550,
+        "sektor": "Hukuk",
+        "meslek": "Kıdemli Hakim"
+    },
+    {
+        "id": 551,
+        "sektor": "Medya",
+        "meslek": "Profesyonel İçerik Üreticisi"
+    },
+    {
+        "id": 552,
+        "sektor": "Medya",
+        "meslek": "Baş İçerik Üreticisi"
+    },
+    {
+        "id": 553,
+        "sektor": "Hukuk",
+        "meslek": "Kıdemli Avukat"
+    },
+    {
+        "id": 554,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel Makine Mühendisi"
+    },
+    {
+        "id": 555,
+        "sektor": "Sağlık",
+        "meslek": "Uzman Psikolog"
+    },
+    {
+        "id": 556,
+        "sektor": "Sağlık",
+        "meslek": "Baş Diyetisyen"
+    },
+    {
+        "id": 557,
+        "sektor": "Finans",
+        "meslek": "Junior Bankacı"
+    },
+    {
+        "id": 558,
+        "sektor": "Spor",
+        "meslek": "Uzman Futbolcu"
+    },
+    {
+        "id": 559,
+        "sektor": "Spor",
+        "meslek": "Baş Futbolcu"
+    },
+    {
+        "id": 560,
+        "sektor": "Medya",
+        "meslek": "Uzman Gazeteci"
+    },
+    {
+        "id": 561,
+        "sektor": "Medya",
+        "meslek": "Profesyonel Gazeteci"
+    },
+    {
+        "id": 562,
+        "sektor": "Mühendislik",
+        "meslek": "Baş Makine Mühendisi"
+    },
+    {
+        "id": 563,
+        "sektor": "Sağlık",
+        "meslek": "Kıdemli Hemşire"
+    },
+    {
+        "id": 564,
+        "sektor": "Finans",
+        "meslek": "Junior Bankacı"
+    },
+    {
+        "id": 565,
+        "sektor": "Spor",
+        "meslek": "Junior Basketbolcu"
+    },
+    {
+        "id": 566,
+        "sektor": "Eğitim",
+        "meslek": "Junior Eğitim Koçu"
+    },
+    {
+        "id": 567,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Veri Analisti"
+    },
+    {
+        "id": 568,
+        "sektor": "Güvenlik",
+        "meslek": "Profesyonel Güvenlik Uzmanı"
+    },
+    {
+        "id": 569,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Öğretmen"
+    },
+    {
+        "id": 570,
+        "sektor": "Spor",
+        "meslek": "Kıdemli Futbolcu"
+    },
+    {
+        "id": 571,
+        "sektor": "Finans",
+        "meslek": "Kıdemli Bankacı"
+    },
+    {
+        "id": 572,
+        "sektor": "Mühendislik",
+        "meslek": "Baş İnşaat Mühendisi"
+    },
+    {
+        "id": 573,
+        "sektor": "Sağlık",
+        "meslek": "Junior Psikolog"
+    },
+    {
+        "id": 574,
+        "sektor": "Eğitim",
+        "meslek": "Uzman Öğretmen"
+    },
+    {
+        "id": 575,
+        "sektor": "Finans",
+        "meslek": "Kıdemli Yatırım Uzmanı"
+    },
+    {
+        "id": 576,
+        "sektor": "Medya",
+        "meslek": "Profesyonel İçerik Üreticisi"
+    },
+    {
+        "id": 577,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Asker"
+    },
+    {
+        "id": 578,
+        "sektor": "Teknoloji",
+        "meslek": "Baş Oyun Geliştirici"
+    },
+    {
+        "id": 579,
+        "sektor": "Hukuk",
+        "meslek": "Kıdemli Avukat"
+    },
+    {
+        "id": 580,
+        "sektor": "Güvenlik",
+        "meslek": "Profesyonel Güvenlik Uzmanı"
+    },
+    {
+        "id": 581,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Yatırım Uzmanı"
+    },
+    {
+        "id": 582,
+        "sektor": "Güvenlik",
+        "meslek": "Junior Asker"
+    },
+    {
+        "id": 583,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel Elektrik Mühendisi"
+    },
+    {
+        "id": 584,
+        "sektor": "Eğitim",
+        "meslek": "Uzman Öğretmen"
+    },
+    {
+        "id": 585,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Diyetisyen"
+    },
+    {
+        "id": 586,
+        "sektor": "Spor",
+        "meslek": "Profesyonel Futbolcu"
+    },
+    {
+        "id": 587,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Hakim"
+    },
+    {
+        "id": 588,
+        "sektor": "Medya",
+        "meslek": "Uzman Sunucu"
+    },
+    {
+        "id": 589,
+        "sektor": "Güvenlik",
+        "meslek": "Junior Asker"
+    },
+    {
+        "id": 590,
+        "sektor": "Spor",
+        "meslek": "Baş Antrenör"
+    },
+    {
+        "id": 591,
+        "sektor": "Teknoloji",
+        "meslek": "Uzman Oyun Geliştirici"
+    },
+    {
+        "id": 592,
+        "sektor": "Mühendislik",
+        "meslek": "Junior Elektrik Mühendisi"
+    },
+    {
+        "id": 593,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Muhasebeci"
+    },
+    {
+        "id": 594,
+        "sektor": "Medya",
+        "meslek": "Profesyonel Gazeteci"
+    },
+    {
+        "id": 595,
+        "sektor": "Güvenlik",
+        "meslek": "Profesyonel Güvenlik Uzmanı"
+    },
+    {
+        "id": 596,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Savcı"
+    },
+    {
+        "id": 597,
+        "sektor": "Finans",
+        "meslek": "Junior Yatırım Uzmanı"
+    },
+    {
+        "id": 598,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Asker"
+    },
+    {
+        "id": 599,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Güvenlik Uzmanı"
+    },
+    {
+        "id": 600,
+        "sektor": "Medya",
+        "meslek": "Profesyonel Gazeteci"
+    },
+    {
+        "id": 601,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Asker"
+    },
+    {
+        "id": 602,
+        "sektor": "Spor",
+        "meslek": "Kıdemli Futbolcu"
+    },
+    {
+        "id": 603,
+        "sektor": "Medya",
+        "meslek": "Baş Gazeteci"
+    },
+    {
+        "id": 604,
+        "sektor": "Mühendislik",
+        "meslek": "Kıdemli Elektrik Mühendisi"
+    },
+    {
+        "id": 605,
+        "sektor": "Güvenlik",
+        "meslek": "Baş Güvenlik Uzmanı"
+    },
+    {
+        "id": 606,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Asker"
+    },
+    {
+        "id": 607,
+        "sektor": "Finans",
+        "meslek": "Kıdemli Bankacı"
+    },
+    {
+        "id": 608,
+        "sektor": "Sağlık",
+        "meslek": "Kıdemli Doktor"
+    },
+    {
+        "id": 609,
+        "sektor": "Sanat",
+        "meslek": "Junior Yazar"
+    },
+    {
+        "id": 610,
+        "sektor": "Finans",
+        "meslek": "Uzman Yatırım Uzmanı"
+    },
+    {
+        "id": 611,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Veri Analisti"
+    },
+    {
+        "id": 612,
+        "sektor": "Teknoloji",
+        "meslek": "Uzman Oyun Geliştirici"
+    },
+    {
+        "id": 613,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel Elektrik Mühendisi"
+    },
+    {
+        "id": 614,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 615,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Akademisyen"
+    },
+    {
+        "id": 616,
+        "sektor": "Hukuk",
+        "meslek": "Junior Savcı"
+    },
+    {
+        "id": 617,
+        "sektor": "Eğitim",
+        "meslek": "Junior Öğretmen"
+    },
+    {
+        "id": 618,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Hemşire"
+    },
+    {
+        "id": 619,
+        "sektor": "Medya",
+        "meslek": "Kıdemli Gazeteci"
+    },
+    {
+        "id": 620,
+        "sektor": "Spor",
+        "meslek": "Junior Antrenör"
+    },
+    {
+        "id": 621,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Oyun Geliştirici"
+    },
+    {
+        "id": 622,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Polis"
+    },
+    {
+        "id": 623,
+        "sektor": "Eğitim",
+        "meslek": "Baş Öğretmen"
+    },
+    {
+        "id": 624,
+        "sektor": "Finans",
+        "meslek": "Baş Yatırım Uzmanı"
+    },
+    {
+        "id": 625,
+        "sektor": "Hukuk",
+        "meslek": "Uzman Hakim"
+    },
+    {
+        "id": 626,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Öğretmen"
+    },
+    {
+        "id": 627,
+        "sektor": "Güvenlik",
+        "meslek": "Junior Polis"
+    },
+    {
+        "id": 628,
+        "sektor": "Finans",
+        "meslek": "Uzman Bankacı"
+    },
+    {
+        "id": 629,
+        "sektor": "Sağlık",
+        "meslek": "Uzman Psikolog"
+    },
+    {
+        "id": 630,
+        "sektor": "Spor",
+        "meslek": "Profesyonel Futbolcu"
+    },
+    {
+        "id": 631,
+        "sektor": "Eğitim",
+        "meslek": "Uzman Eğitim Koçu"
+    },
+    {
+        "id": 632,
+        "sektor": "Finans",
+        "meslek": "Uzman Yatırım Uzmanı"
+    },
+    {
+        "id": 633,
+        "sektor": "Eğitim",
+        "meslek": "Junior Akademisyen"
+    },
+    {
+        "id": 634,
+        "sektor": "Teknoloji",
+        "meslek": "Kıdemli Yazılım Geliştirici"
+    },
+    {
+        "id": 635,
+        "sektor": "Teknoloji",
+        "meslek": "Kıdemli Yazılım Geliştirici"
+    },
+    {
+        "id": 636,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Muhasebeci"
+    },
+    {
+        "id": 637,
+        "sektor": "Sanat",
+        "meslek": "Kıdemli Yazar"
+    },
+    {
+        "id": 638,
+        "sektor": "Spor",
+        "meslek": "Uzman Antrenör"
+    },
+    {
+        "id": 639,
+        "sektor": "Mühendislik",
+        "meslek": "Baş Elektrik Mühendisi"
+    },
+    {
+        "id": 640,
+        "sektor": "Spor",
+        "meslek": "Baş Futbolcu"
+    },
+    {
+        "id": 641,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Öğretmen"
+    },
+    {
+        "id": 642,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 643,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Asker"
+    },
+    {
+        "id": 644,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Polis"
+    },
+    {
+        "id": 645,
+        "sektor": "Eğitim",
+        "meslek": "Junior Akademisyen"
+    },
+    {
+        "id": 646,
+        "sektor": "Eğitim",
+        "meslek": "Uzman Öğretmen"
+    },
+    {
+        "id": 647,
+        "sektor": "Medya",
+        "meslek": "Baş İçerik Üreticisi"
+    },
+    {
+        "id": 648,
+        "sektor": "Finans",
+        "meslek": "Baş Muhasebeci"
+    },
+    {
+        "id": 649,
+        "sektor": "Medya",
+        "meslek": "Junior Sunucu"
+    },
+    {
+        "id": 650,
+        "sektor": "Eğitim",
+        "meslek": "Uzman Eğitim Koçu"
+    },
+    {
+        "id": 651,
+        "sektor": "Medya",
+        "meslek": "Baş Gazeteci"
+    },
+    {
+        "id": 652,
+        "sektor": "Sağlık",
+        "meslek": "Junior Doktor"
+    },
+    {
+        "id": 653,
+        "sektor": "Medya",
+        "meslek": "Kıdemli Sunucu"
+    },
+    {
+        "id": 654,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Asker"
+    },
+    {
+        "id": 655,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Polis"
+    },
+    {
+        "id": 656,
+        "sektor": "Sağlık",
+        "meslek": "Kıdemli Psikolog"
+    },
+    {
+        "id": 657,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Savcı"
+    },
+    {
+        "id": 658,
+        "sektor": "Spor",
+        "meslek": "Kıdemli Antrenör"
+    },
+    {
+        "id": 659,
+        "sektor": "Spor",
+        "meslek": "Junior Futbolcu"
+    },
+    {
+        "id": 660,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Eğitim Koçu"
+    },
+    {
+        "id": 661,
+        "sektor": "Sanat",
+        "meslek": "Kıdemli Müzisyen"
+    },
+    {
+        "id": 662,
+        "sektor": "Eğitim",
+        "meslek": "Uzman Öğretmen"
+    },
+    {
+        "id": 663,
+        "sektor": "Hukuk",
+        "meslek": "Junior Avukat"
+    },
+    {
+        "id": 664,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Akademisyen"
+    },
+    {
+        "id": 665,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Diyetisyen"
+    },
+    {
+        "id": 666,
+        "sektor": "Sanat",
+        "meslek": "Baş Yazar"
+    },
+    {
+        "id": 667,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Yazılım Geliştirici"
+    },
+    {
+        "id": 668,
+        "sektor": "Sağlık",
+        "meslek": "Uzman Diyetisyen"
+    },
+    {
+        "id": 669,
+        "sektor": "Güvenlik",
+        "meslek": "Baş Polis"
+    },
+    {
+        "id": 670,
+        "sektor": "Güvenlik",
+        "meslek": "Profesyonel Güvenlik Uzmanı"
+    },
+    {
+        "id": 671,
+        "sektor": "Eğitim",
+        "meslek": "Uzman Akademisyen"
+    },
+    {
+        "id": 672,
+        "sektor": "Medya",
+        "meslek": "Profesyonel Sunucu"
+    },
+    {
+        "id": 673,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Asker"
+    },
+    {
+        "id": 674,
+        "sektor": "Teknoloji",
+        "meslek": "Baş Veri Analisti"
+    },
+    {
+        "id": 675,
+        "sektor": "Sanat",
+        "meslek": "Baş Müzisyen"
+    },
+    {
+        "id": 676,
+        "sektor": "Spor",
+        "meslek": "Kıdemli Basketbolcu"
+    },
+    {
+        "id": 677,
+        "sektor": "Mühendislik",
+        "meslek": "Baş Makine Mühendisi"
+    },
+    {
+        "id": 678,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Öğretmen"
+    },
+    {
+        "id": 679,
+        "sektor": "Medya",
+        "meslek": "Baş İçerik Üreticisi"
+    },
+    {
+        "id": 680,
+        "sektor": "Medya",
+        "meslek": "Junior Gazeteci"
+    },
+    {
+        "id": 681,
+        "sektor": "Hukuk",
+        "meslek": "Kıdemli Avukat"
+    },
+    {
+        "id": 682,
+        "sektor": "Sağlık",
+        "meslek": "Kıdemli Doktor"
+    },
+    {
+        "id": 683,
+        "sektor": "Medya",
+        "meslek": "Kıdemli Gazeteci"
+    },
+    {
+        "id": 684,
+        "sektor": "Sanat",
+        "meslek": "Uzman Müzisyen"
+    },
+    {
+        "id": 685,
+        "sektor": "Mühendislik",
+        "meslek": "Kıdemli Makine Mühendisi"
+    },
+    {
+        "id": 686,
+        "sektor": "Mühendislik",
+        "meslek": "Junior Makine Mühendisi"
+    },
+    {
+        "id": 687,
+        "sektor": "Sağlık",
+        "meslek": "Kıdemli Diyetisyen"
+    },
+    {
+        "id": 688,
+        "sektor": "Finans",
+        "meslek": "Uzman Yatırım Uzmanı"
+    },
+    {
+        "id": 689,
+        "sektor": "Sağlık",
+        "meslek": "Uzman Hemşire"
+    },
+    {
+        "id": 690,
+        "sektor": "Sanat",
+        "meslek": "Baş Müzisyen"
+    },
+    {
+        "id": 691,
+        "sektor": "Medya",
+        "meslek": "Profesyonel Sunucu"
+    },
+    {
+        "id": 692,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Polis"
+    },
+    {
+        "id": 693,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Akademisyen"
+    },
+    {
+        "id": 694,
+        "sektor": "Medya",
+        "meslek": "Kıdemli İçerik Üreticisi"
+    },
+    {
+        "id": 695,
+        "sektor": "Sanat",
+        "meslek": "Uzman Grafik Tasarımcı"
+    },
+    {
+        "id": 696,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Hemşire"
+    },
+    {
+        "id": 697,
+        "sektor": "Güvenlik",
+        "meslek": "Baş Asker"
+    },
+    {
+        "id": 698,
+        "sektor": "Hukuk",
+        "meslek": "Junior Avukat"
+    },
+    {
+        "id": 699,
+        "sektor": "Spor",
+        "meslek": "Uzman Antrenör"
+    },
+    {
+        "id": 700,
+        "sektor": "Güvenlik",
+        "meslek": "Baş Polis"
+    },
+    {
+        "id": 701,
+        "sektor": "Teknoloji",
+        "meslek": "Kıdemli Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 702,
+        "sektor": "Finans",
+        "meslek": "Junior Muhasebeci"
+    },
+    {
+        "id": 703,
+        "sektor": "Mühendislik",
+        "meslek": "Junior İnşaat Mühendisi"
+    },
+    {
+        "id": 704,
+        "sektor": "Mühendislik",
+        "meslek": "Uzman İnşaat Mühendisi"
+    },
+    {
+        "id": 705,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Savcı"
+    },
+    {
+        "id": 706,
+        "sektor": "Teknoloji",
+        "meslek": "Baş Yazılım Geliştirici"
+    },
+    {
+        "id": 707,
+        "sektor": "Sağlık",
+        "meslek": "Junior Diyetisyen"
+    },
+    {
+        "id": 708,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Diyetisyen"
+    },
+    {
+        "id": 709,
+        "sektor": "Medya",
+        "meslek": "Baş İçerik Üreticisi"
+    },
+    {
+        "id": 710,
+        "sektor": "Spor",
+        "meslek": "Baş Basketbolcu"
+    },
+    {
+        "id": 711,
+        "sektor": "Sanat",
+        "meslek": "Profesyonel Müzisyen"
+    },
+    {
+        "id": 712,
+        "sektor": "Güvenlik",
+        "meslek": "Junior Polis"
+    },
+    {
+        "id": 713,
+        "sektor": "Finans",
+        "meslek": "Baş Muhasebeci"
+    },
+    {
+        "id": 714,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Akademisyen"
+    },
+    {
+        "id": 715,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Doktor"
+    },
+    {
+        "id": 716,
+        "sektor": "Spor",
+        "meslek": "Kıdemli Futbolcu"
+    },
+    {
+        "id": 717,
+        "sektor": "Medya",
+        "meslek": "Baş İçerik Üreticisi"
+    },
+    {
+        "id": 718,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Güvenlik Uzmanı"
+    },
+    {
+        "id": 719,
+        "sektor": "Medya",
+        "meslek": "Baş Sunucu"
+    },
+    {
+        "id": 720,
+        "sektor": "Eğitim",
+        "meslek": "Uzman Akademisyen"
+    },
+    {
+        "id": 721,
+        "sektor": "Güvenlik",
+        "meslek": "Baş Asker"
+    },
+    {
+        "id": 722,
+        "sektor": "Teknoloji",
+        "meslek": "Kıdemli Oyun Geliştirici"
+    },
+    {
+        "id": 723,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Hakim"
+    },
+    {
+        "id": 724,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Güvenlik Uzmanı"
+    },
+    {
+        "id": 725,
+        "sektor": "Hukuk",
+        "meslek": "Baş Savcı"
+    },
+    {
+        "id": 726,
+        "sektor": "Finans",
+        "meslek": "Kıdemli Bankacı"
+    },
+    {
+        "id": 727,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Bankacı"
+    },
+    {
+        "id": 728,
+        "sektor": "Teknoloji",
+        "meslek": "Kıdemli Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 729,
+        "sektor": "Sanat",
+        "meslek": "Profesyonel Animatör"
+    },
+    {
+        "id": 730,
+        "sektor": "Sanat",
+        "meslek": "Baş Müzisyen"
+    },
+    {
+        "id": 731,
+        "sektor": "Hukuk",
+        "meslek": "Uzman Savcı"
+    },
+    {
+        "id": 732,
+        "sektor": "Sanat",
+        "meslek": "Uzman Grafik Tasarımcı"
+    },
+    {
+        "id": 733,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel İnşaat Mühendisi"
+    },
+    {
+        "id": 734,
+        "sektor": "Teknoloji",
+        "meslek": "Baş Yazılım Geliştirici"
+    },
+    {
+        "id": 735,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Yatırım Uzmanı"
+    },
+    {
+        "id": 736,
+        "sektor": "Güvenlik",
+        "meslek": "Junior Polis"
+    },
+    {
+        "id": 737,
+        "sektor": "Sanat",
+        "meslek": "Junior Animatör"
+    },
+    {
+        "id": 738,
+        "sektor": "Güvenlik",
+        "meslek": "Baş Güvenlik Uzmanı"
+    },
+    {
+        "id": 739,
+        "sektor": "Sanat",
+        "meslek": "Profesyonel Grafik Tasarımcı"
+    },
+    {
+        "id": 740,
+        "sektor": "Finans",
+        "meslek": "Uzman Yatırım Uzmanı"
+    },
+    {
+        "id": 741,
+        "sektor": "Sanat",
+        "meslek": "Uzman Yazar"
+    },
+    {
+        "id": 742,
+        "sektor": "Finans",
+        "meslek": "Uzman Yatırım Uzmanı"
+    },
+    {
+        "id": 743,
+        "sektor": "Sağlık",
+        "meslek": "Uzman Doktor"
+    },
+    {
+        "id": 744,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Güvenlik Uzmanı"
+    },
+    {
+        "id": 745,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Bankacı"
+    },
+    {
+        "id": 746,
+        "sektor": "Spor",
+        "meslek": "Profesyonel Antrenör"
+    },
+    {
+        "id": 747,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel Elektrik Mühendisi"
+    },
+    {
+        "id": 748,
+        "sektor": "Hukuk",
+        "meslek": "Uzman Avukat"
+    },
+    {
+        "id": 749,
+        "sektor": "Spor",
+        "meslek": "Junior Basketbolcu"
+    },
+    {
+        "id": 750,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 751,
+        "sektor": "Medya",
+        "meslek": "Kıdemli Sunucu"
+    },
+    {
+        "id": 752,
+        "sektor": "Sağlık",
+        "meslek": "Uzman Psikolog"
+    },
+    {
+        "id": 753,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Diyetisyen"
+    },
+    {
+        "id": 754,
+        "sektor": "Mühendislik",
+        "meslek": "Uzman Makine Mühendisi"
+    },
+    {
+        "id": 755,
+        "sektor": "Güvenlik",
+        "meslek": "Junior Güvenlik Uzmanı"
+    },
+    {
+        "id": 756,
+        "sektor": "Sağlık",
+        "meslek": "Junior Diyetisyen"
+    },
+    {
+        "id": 757,
+        "sektor": "Medya",
+        "meslek": "Baş Gazeteci"
+    },
+    {
+        "id": 758,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 759,
+        "sektor": "Sanat",
+        "meslek": "Uzman Yazar"
+    },
+    {
+        "id": 760,
+        "sektor": "Hukuk",
+        "meslek": "Baş Avukat"
+    },
+    {
+        "id": 761,
+        "sektor": "Medya",
+        "meslek": "Junior Sunucu"
+    },
+    {
+        "id": 762,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Hemşire"
+    },
+    {
+        "id": 763,
+        "sektor": "Mühendislik",
+        "meslek": "Uzman Elektrik Mühendisi"
+    },
+    {
+        "id": 764,
+        "sektor": "Eğitim",
+        "meslek": "Uzman Akademisyen"
+    },
+    {
+        "id": 765,
+        "sektor": "Mühendislik",
+        "meslek": "Uzman Elektrik Mühendisi"
+    },
+    {
+        "id": 766,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Akademisyen"
+    },
+    {
+        "id": 767,
+        "sektor": "Spor",
+        "meslek": "Junior Basketbolcu"
+    },
+    {
+        "id": 768,
+        "sektor": "Eğitim",
+        "meslek": "Junior Öğretmen"
+    },
+    {
+        "id": 769,
+        "sektor": "Hukuk",
+        "meslek": "Baş Avukat"
+    },
+    {
+        "id": 770,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Akademisyen"
+    },
+    {
+        "id": 771,
+        "sektor": "Güvenlik",
+        "meslek": "Junior Güvenlik Uzmanı"
+    },
+    {
+        "id": 772,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Eğitim Koçu"
+    },
+    {
+        "id": 773,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Eğitim Koçu"
+    },
+    {
+        "id": 774,
+        "sektor": "Mühendislik",
+        "meslek": "Uzman Elektrik Mühendisi"
+    },
+    {
+        "id": 775,
+        "sektor": "Güvenlik",
+        "meslek": "Baş Asker"
+    },
+    {
+        "id": 776,
+        "sektor": "Mühendislik",
+        "meslek": "Baş Elektrik Mühendisi"
+    },
+    {
+        "id": 777,
+        "sektor": "Spor",
+        "meslek": "Baş Futbolcu"
+    },
+    {
+        "id": 778,
+        "sektor": "Eğitim",
+        "meslek": "Uzman Öğretmen"
+    },
+    {
+        "id": 779,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Yazılım Geliştirici"
+    },
+    {
+        "id": 780,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Polis"
+    },
+    {
+        "id": 781,
+        "sektor": "Finans",
+        "meslek": "Uzman Yatırım Uzmanı"
+    },
+    {
+        "id": 782,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Veri Analisti"
+    },
+    {
+        "id": 783,
+        "sektor": "Mühendislik",
+        "meslek": "Junior Makine Mühendisi"
+    },
+    {
+        "id": 784,
+        "sektor": "Sağlık",
+        "meslek": "Junior Psikolog"
+    },
+    {
+        "id": 785,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Asker"
+    },
+    {
+        "id": 786,
+        "sektor": "Mühendislik",
+        "meslek": "Uzman Makine Mühendisi"
+    },
+    {
+        "id": 787,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Hemşire"
+    },
+    {
+        "id": 788,
+        "sektor": "Güvenlik",
+        "meslek": "Junior Güvenlik Uzmanı"
+    },
+    {
+        "id": 789,
+        "sektor": "Hukuk",
+        "meslek": "Baş Hakim"
+    },
+    {
+        "id": 790,
+        "sektor": "Medya",
+        "meslek": "Uzman Sunucu"
+    },
+    {
+        "id": 791,
+        "sektor": "Eğitim",
+        "meslek": "Baş Akademisyen"
+    },
+    {
+        "id": 792,
+        "sektor": "Teknoloji",
+        "meslek": "Kıdemli Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 793,
+        "sektor": "Sanat",
+        "meslek": "Junior Animatör"
+    },
+    {
+        "id": 794,
+        "sektor": "Medya",
+        "meslek": "Kıdemli Sunucu"
+    },
+    {
+        "id": 795,
+        "sektor": "Sanat",
+        "meslek": "Uzman Müzisyen"
+    },
+    {
+        "id": 796,
+        "sektor": "Medya",
+        "meslek": "Baş Sunucu"
+    },
+    {
+        "id": 797,
+        "sektor": "Eğitim",
+        "meslek": "Junior Akademisyen"
+    },
+    {
+        "id": 798,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Muhasebeci"
+    },
+    {
+        "id": 799,
+        "sektor": "Teknoloji",
+        "meslek": "Baş Oyun Geliştirici"
+    },
+    {
+        "id": 800,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Güvenlik Uzmanı"
+    },
+    {
+        "id": 801,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Hemşire"
+    },
+    {
+        "id": 802,
+        "sektor": "Hukuk",
+        "meslek": "Kıdemli Savcı"
+    },
+    {
+        "id": 803,
+        "sektor": "Spor",
+        "meslek": "Baş Antrenör"
+    },
+    {
+        "id": 804,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Yatırım Uzmanı"
+    },
+    {
+        "id": 805,
+        "sektor": "Eğitim",
+        "meslek": "Baş Eğitim Koçu"
+    },
+    {
+        "id": 806,
+        "sektor": "Hukuk",
+        "meslek": "Baş Savcı"
+    },
+    {
+        "id": 807,
+        "sektor": "Medya",
+        "meslek": "Baş Gazeteci"
+    },
+    {
+        "id": 808,
+        "sektor": "Mühendislik",
+        "meslek": "Kıdemli İnşaat Mühendisi"
+    },
+    {
+        "id": 809,
+        "sektor": "Finans",
+        "meslek": "Junior Yatırım Uzmanı"
+    },
+    {
+        "id": 810,
+        "sektor": "Teknoloji",
+        "meslek": "Baş Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 811,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Eğitim Koçu"
+    },
+    {
+        "id": 812,
+        "sektor": "Güvenlik",
+        "meslek": "Junior Asker"
+    },
+    {
+        "id": 813,
+        "sektor": "Sağlık",
+        "meslek": "Kıdemli Diyetisyen"
+    },
+    {
+        "id": 814,
+        "sektor": "Sanat",
+        "meslek": "Junior Animatör"
+    },
+    {
+        "id": 815,
+        "sektor": "Spor",
+        "meslek": "Profesyonel Futbolcu"
+    },
+    {
+        "id": 816,
+        "sektor": "Teknoloji",
+        "meslek": "Uzman Oyun Geliştirici"
+    },
+    {
+        "id": 817,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel İnşaat Mühendisi"
+    },
+    {
+        "id": 818,
+        "sektor": "Güvenlik",
+        "meslek": "Junior Güvenlik Uzmanı"
+    },
+    {
+        "id": 819,
+        "sektor": "Spor",
+        "meslek": "Kıdemli Antrenör"
+    },
+    {
+        "id": 820,
+        "sektor": "Spor",
+        "meslek": "Kıdemli Antrenör"
+    },
+    {
+        "id": 821,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel İnşaat Mühendisi"
+    },
+    {
+        "id": 822,
+        "sektor": "Finans",
+        "meslek": "Junior Muhasebeci"
+    },
+    {
+        "id": 823,
+        "sektor": "Spor",
+        "meslek": "Uzman Basketbolcu"
+    },
+    {
+        "id": 824,
+        "sektor": "Mühendislik",
+        "meslek": "Baş İnşaat Mühendisi"
+    },
+    {
+        "id": 825,
+        "sektor": "Teknoloji",
+        "meslek": "Baş Oyun Geliştirici"
+    },
+    {
+        "id": 826,
+        "sektor": "Medya",
+        "meslek": "Junior İçerik Üreticisi"
+    },
+    {
+        "id": 827,
+        "sektor": "Hukuk",
+        "meslek": "Baş Savcı"
+    },
+    {
+        "id": 828,
+        "sektor": "Eğitim",
+        "meslek": "Baş Akademisyen"
+    },
+    {
+        "id": 829,
+        "sektor": "Mühendislik",
+        "meslek": "Junior Elektrik Mühendisi"
+    },
+    {
+        "id": 830,
+        "sektor": "Hukuk",
+        "meslek": "Kıdemli Avukat"
+    },
+    {
+        "id": 831,
+        "sektor": "Sağlık",
+        "meslek": "Junior Doktor"
+    },
+    {
+        "id": 832,
+        "sektor": "Finans",
+        "meslek": "Junior Muhasebeci"
+    },
+    {
+        "id": 833,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Öğretmen"
+    },
+    {
+        "id": 834,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Asker"
+    },
+    {
+        "id": 835,
+        "sektor": "Finans",
+        "meslek": "Uzman Yatırım Uzmanı"
+    },
+    {
+        "id": 836,
+        "sektor": "Eğitim",
+        "meslek": "Junior Öğretmen"
+    },
+    {
+        "id": 837,
+        "sektor": "Spor",
+        "meslek": "Kıdemli Futbolcu"
+    },
+    {
+        "id": 838,
+        "sektor": "Sağlık",
+        "meslek": "Uzman Diyetisyen"
+    },
+    {
+        "id": 839,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Eğitim Koçu"
+    },
+    {
+        "id": 840,
+        "sektor": "Medya",
+        "meslek": "Junior Gazeteci"
+    },
+    {
+        "id": 841,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel İnşaat Mühendisi"
+    },
+    {
+        "id": 842,
+        "sektor": "Hukuk",
+        "meslek": "Baş Hakim"
+    },
+    {
+        "id": 843,
+        "sektor": "Sağlık",
+        "meslek": "Uzman Psikolog"
+    },
+    {
+        "id": 844,
+        "sektor": "Sanat",
+        "meslek": "Kıdemli Grafik Tasarımcı"
+    },
+    {
+        "id": 845,
+        "sektor": "Sağlık",
+        "meslek": "Junior Hemşire"
+    },
+    {
+        "id": 846,
+        "sektor": "Teknoloji",
+        "meslek": "Baş Oyun Geliştirici"
+    },
+    {
+        "id": 847,
+        "sektor": "Güvenlik",
+        "meslek": "Profesyonel Polis"
+    },
+    {
+        "id": 848,
+        "sektor": "Eğitim",
+        "meslek": "Junior Öğretmen"
+    },
+    {
+        "id": 849,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Güvenlik Uzmanı"
+    },
+    {
+        "id": 850,
+        "sektor": "Medya",
+        "meslek": "Kıdemli Sunucu"
+    },
+    {
+        "id": 851,
+        "sektor": "Sanat",
+        "meslek": "Baş Grafik Tasarımcı"
+    },
+    {
+        "id": 852,
+        "sektor": "Mühendislik",
+        "meslek": "Baş İnşaat Mühendisi"
+    },
+    {
+        "id": 853,
+        "sektor": "Sanat",
+        "meslek": "Uzman Animatör"
+    },
+    {
+        "id": 854,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Diyetisyen"
+    },
+    {
+        "id": 855,
+        "sektor": "Teknoloji",
+        "meslek": "Baş Veri Analisti"
+    },
+    {
+        "id": 856,
+        "sektor": "Spor",
+        "meslek": "Profesyonel Antrenör"
+    },
+    {
+        "id": 857,
+        "sektor": "Spor",
+        "meslek": "Uzman Futbolcu"
+    },
+    {
+        "id": 858,
+        "sektor": "Sağlık",
+        "meslek": "Kıdemli Doktor"
+    },
+    {
+        "id": 859,
+        "sektor": "Teknoloji",
+        "meslek": "Uzman Oyun Geliştirici"
+    },
+    {
+        "id": 860,
+        "sektor": "Hukuk",
+        "meslek": "Kıdemli Hakim"
+    },
+    {
+        "id": 861,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel İnşaat Mühendisi"
+    },
+    {
+        "id": 862,
+        "sektor": "Hukuk",
+        "meslek": "Baş Savcı"
+    },
+    {
+        "id": 863,
+        "sektor": "Sanat",
+        "meslek": "Junior Müzisyen"
+    },
+    {
+        "id": 864,
+        "sektor": "Finans",
+        "meslek": "Uzman Bankacı"
+    },
+    {
+        "id": 865,
+        "sektor": "Sağlık",
+        "meslek": "Baş Psikolog"
+    },
+    {
+        "id": 866,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Güvenlik Uzmanı"
+    },
+    {
+        "id": 867,
+        "sektor": "Finans",
+        "meslek": "Junior Muhasebeci"
+    },
+    {
+        "id": 868,
+        "sektor": "Mühendislik",
+        "meslek": "Baş Elektrik Mühendisi"
+    },
+    {
+        "id": 869,
+        "sektor": "Mühendislik",
+        "meslek": "Baş İnşaat Mühendisi"
+    },
+    {
+        "id": 870,
+        "sektor": "Hukuk",
+        "meslek": "Kıdemli Savcı"
+    },
+    {
+        "id": 871,
+        "sektor": "Mühendislik",
+        "meslek": "Baş Elektrik Mühendisi"
+    },
+    {
+        "id": 872,
+        "sektor": "Güvenlik",
+        "meslek": "Junior Polis"
+    },
+    {
+        "id": 873,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Yazılım Geliştirici"
+    },
+    {
+        "id": 874,
+        "sektor": "Sağlık",
+        "meslek": "Kıdemli Doktor"
+    },
+    {
+        "id": 875,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Psikolog"
+    },
+    {
+        "id": 876,
+        "sektor": "Finans",
+        "meslek": "Junior Yatırım Uzmanı"
+    },
+    {
+        "id": 877,
+        "sektor": "Medya",
+        "meslek": "Junior Sunucu"
+    },
+    {
+        "id": 878,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Muhasebeci"
+    },
+    {
+        "id": 879,
+        "sektor": "Teknoloji",
+        "meslek": "Baş Yazılım Geliştirici"
+    },
+    {
+        "id": 880,
+        "sektor": "Medya",
+        "meslek": "Junior İçerik Üreticisi"
+    },
+    {
+        "id": 881,
+        "sektor": "Sağlık",
+        "meslek": "Uzman Diyetisyen"
+    },
+    {
+        "id": 882,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Akademisyen"
+    },
+    {
+        "id": 883,
+        "sektor": "Spor",
+        "meslek": "Uzman Basketbolcu"
+    },
+    {
+        "id": 884,
+        "sektor": "Mühendislik",
+        "meslek": "Kıdemli İnşaat Mühendisi"
+    },
+    {
+        "id": 885,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Güvenlik Uzmanı"
+    },
+    {
+        "id": 886,
+        "sektor": "Hukuk",
+        "meslek": "Kıdemli Savcı"
+    },
+    {
+        "id": 887,
+        "sektor": "Medya",
+        "meslek": "Uzman Sunucu"
+    },
+    {
+        "id": 888,
+        "sektor": "Teknoloji",
+        "meslek": "Baş Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 889,
+        "sektor": "Sağlık",
+        "meslek": "Kıdemli Hemşire"
+    },
+    {
+        "id": 890,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Öğretmen"
+    },
+    {
+        "id": 891,
+        "sektor": "Sağlık",
+        "meslek": "Uzman Diyetisyen"
+    },
+    {
+        "id": 892,
+        "sektor": "Eğitim",
+        "meslek": "Baş Eğitim Koçu"
+    },
+    {
+        "id": 893,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Akademisyen"
+    },
+    {
+        "id": 894,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Yazılım Geliştirici"
+    },
+    {
+        "id": 895,
+        "sektor": "Eğitim",
+        "meslek": "Junior Akademisyen"
+    },
+    {
+        "id": 896,
+        "sektor": "Mühendislik",
+        "meslek": "Baş İnşaat Mühendisi"
+    },
+    {
+        "id": 897,
+        "sektor": "Güvenlik",
+        "meslek": "Baş Polis"
+    },
+    {
+        "id": 898,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel Elektrik Mühendisi"
+    },
+    {
+        "id": 899,
+        "sektor": "Güvenlik",
+        "meslek": "Junior Asker"
+    },
+    {
+        "id": 900,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Güvenlik Uzmanı"
+    },
+    {
+        "id": 901,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel Elektrik Mühendisi"
+    },
+    {
+        "id": 902,
+        "sektor": "Finans",
+        "meslek": "Kıdemli Yatırım Uzmanı"
+    },
+    {
+        "id": 903,
+        "sektor": "Eğitim",
+        "meslek": "Baş Öğretmen"
+    },
+    {
+        "id": 904,
+        "sektor": "Finans",
+        "meslek": "Junior Bankacı"
+    },
+    {
+        "id": 905,
+        "sektor": "Hukuk",
+        "meslek": "Junior Savcı"
+    },
+    {
+        "id": 906,
+        "sektor": "Hukuk",
+        "meslek": "Baş Hakim"
+    },
+    {
+        "id": 907,
+        "sektor": "Medya",
+        "meslek": "Kıdemli İçerik Üreticisi"
+    },
+    {
+        "id": 908,
+        "sektor": "Eğitim",
+        "meslek": "Baş Öğretmen"
+    },
+    {
+        "id": 909,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Yatırım Uzmanı"
+    },
+    {
+        "id": 910,
+        "sektor": "Sanat",
+        "meslek": "Junior Müzisyen"
+    },
+    {
+        "id": 911,
+        "sektor": "Eğitim",
+        "meslek": "Baş Eğitim Koçu"
+    },
+    {
+        "id": 912,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Hemşire"
+    },
+    {
+        "id": 913,
+        "sektor": "Güvenlik",
+        "meslek": "Baş Asker"
+    },
+    {
+        "id": 914,
+        "sektor": "Sağlık",
+        "meslek": "Baş Doktor"
+    },
+    {
+        "id": 915,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Yazılım Geliştirici"
+    },
+    {
+        "id": 916,
+        "sektor": "Eğitim",
+        "meslek": "Kıdemli Eğitim Koçu"
+    },
+    {
+        "id": 917,
+        "sektor": "Finans",
+        "meslek": "Uzman Yatırım Uzmanı"
+    },
+    {
+        "id": 918,
+        "sektor": "Teknoloji",
+        "meslek": "Uzman Oyun Geliştirici"
+    },
+    {
+        "id": 919,
+        "sektor": "Sanat",
+        "meslek": "Junior Animatör"
+    },
+    {
+        "id": 920,
+        "sektor": "Sanat",
+        "meslek": "Junior Grafik Tasarımcı"
+    },
+    {
+        "id": 921,
+        "sektor": "Finans",
+        "meslek": "Junior Muhasebeci"
+    },
+    {
+        "id": 922,
+        "sektor": "Spor",
+        "meslek": "Uzman Antrenör"
+    },
+    {
+        "id": 923,
+        "sektor": "Finans",
+        "meslek": "Junior Yatırım Uzmanı"
+    },
+    {
+        "id": 924,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Savcı"
+    },
+    {
+        "id": 925,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Yazılım Geliştirici"
+    },
+    {
+        "id": 926,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Asker"
+    },
+    {
+        "id": 927,
+        "sektor": "Spor",
+        "meslek": "Junior Antrenör"
+    },
+    {
+        "id": 928,
+        "sektor": "Sağlık",
+        "meslek": "Uzman Hemşire"
+    },
+    {
+        "id": 929,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Güvenlik Uzmanı"
+    },
+    {
+        "id": 930,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Savcı"
+    },
+    {
+        "id": 931,
+        "sektor": "Finans",
+        "meslek": "Uzman Bankacı"
+    },
+    {
+        "id": 932,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Eğitim Koçu"
+    },
+    {
+        "id": 933,
+        "sektor": "Güvenlik",
+        "meslek": "Junior Güvenlik Uzmanı"
+    },
+    {
+        "id": 934,
+        "sektor": "Medya",
+        "meslek": "Uzman Sunucu"
+    },
+    {
+        "id": 935,
+        "sektor": "Medya",
+        "meslek": "Uzman Sunucu"
+    },
+    {
+        "id": 936,
+        "sektor": "Mühendislik",
+        "meslek": "Uzman Elektrik Mühendisi"
+    },
+    {
+        "id": 937,
+        "sektor": "Hukuk",
+        "meslek": "Junior Avukat"
+    },
+    {
+        "id": 938,
+        "sektor": "Spor",
+        "meslek": "Baş Futbolcu"
+    },
+    {
+        "id": 939,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Güvenlik Uzmanı"
+    },
+    {
+        "id": 940,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Hakim"
+    },
+    {
+        "id": 941,
+        "sektor": "Mühendislik",
+        "meslek": "Junior Makine Mühendisi"
+    },
+    {
+        "id": 942,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Asker"
+    },
+    {
+        "id": 943,
+        "sektor": "Medya",
+        "meslek": "Baş Sunucu"
+    },
+    {
+        "id": 944,
+        "sektor": "Finans",
+        "meslek": "Profesyonel Bankacı"
+    },
+    {
+        "id": 945,
+        "sektor": "Spor",
+        "meslek": "Uzman Antrenör"
+    },
+    {
+        "id": 946,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Avukat"
+    },
+    {
+        "id": 947,
+        "sektor": "Güvenlik",
+        "meslek": "Baş Güvenlik Uzmanı"
+    },
+    {
+        "id": 948,
+        "sektor": "Sanat",
+        "meslek": "Profesyonel Müzisyen"
+    },
+    {
+        "id": 949,
+        "sektor": "Güvenlik",
+        "meslek": "Baş Güvenlik Uzmanı"
+    },
+    {
+        "id": 950,
+        "sektor": "Sanat",
+        "meslek": "Baş Müzisyen"
+    },
+    {
+        "id": 951,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel Elektrik Mühendisi"
+    },
+    {
+        "id": 952,
+        "sektor": "Medya",
+        "meslek": "Baş İçerik Üreticisi"
+    },
+    {
+        "id": 953,
+        "sektor": "Teknoloji",
+        "meslek": "Baş Oyun Geliştirici"
+    },
+    {
+        "id": 954,
+        "sektor": "Sağlık",
+        "meslek": "Kıdemli Psikolog"
+    },
+    {
+        "id": 955,
+        "sektor": "Medya",
+        "meslek": "Kıdemli Gazeteci"
+    },
+    {
+        "id": 956,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Asker"
+    },
+    {
+        "id": 957,
+        "sektor": "Teknoloji",
+        "meslek": "Kıdemli Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 958,
+        "sektor": "Teknoloji",
+        "meslek": "Uzman Veri Analisti"
+    },
+    {
+        "id": 959,
+        "sektor": "Mühendislik",
+        "meslek": "Baş Elektrik Mühendisi"
+    },
+    {
+        "id": 960,
+        "sektor": "Medya",
+        "meslek": "Profesyonel Gazeteci"
+    },
+    {
+        "id": 961,
+        "sektor": "Medya",
+        "meslek": "Kıdemli İçerik Üreticisi"
+    },
+    {
+        "id": 962,
+        "sektor": "Spor",
+        "meslek": "Junior Antrenör"
+    },
+    {
+        "id": 963,
+        "sektor": "Spor",
+        "meslek": "Profesyonel Futbolcu"
+    },
+    {
+        "id": 964,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Yazılım Geliştirici"
+    },
+    {
+        "id": 965,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel Elektrik Mühendisi"
+    },
+    {
+        "id": 966,
+        "sektor": "Güvenlik",
+        "meslek": "Profesyonel Polis"
+    },
+    {
+        "id": 967,
+        "sektor": "Eğitim",
+        "meslek": "Junior Akademisyen"
+    },
+    {
+        "id": 968,
+        "sektor": "Hukuk",
+        "meslek": "Junior Avukat"
+    },
+    {
+        "id": 969,
+        "sektor": "Sanat",
+        "meslek": "Profesyonel Yazar"
+    },
+    {
+        "id": 970,
+        "sektor": "Finans",
+        "meslek": "Uzman Muhasebeci"
+    },
+    {
+        "id": 971,
+        "sektor": "Spor",
+        "meslek": "Profesyonel Futbolcu"
+    },
+    {
+        "id": 972,
+        "sektor": "Sanat",
+        "meslek": "Profesyonel Yazar"
+    },
+    {
+        "id": 973,
+        "sektor": "Spor",
+        "meslek": "Uzman Basketbolcu"
+    },
+    {
+        "id": 974,
+        "sektor": "Sağlık",
+        "meslek": "Baş Doktor"
+    },
+    {
+        "id": 975,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Öğretmen"
+    },
+    {
+        "id": 976,
+        "sektor": "Hukuk",
+        "meslek": "Profesyonel Hakim"
+    },
+    {
+        "id": 977,
+        "sektor": "Mühendislik",
+        "meslek": "Profesyonel Makine Mühendisi"
+    },
+    {
+        "id": 978,
+        "sektor": "Mühendislik",
+        "meslek": "Kıdemli İnşaat Mühendisi"
+    },
+    {
+        "id": 979,
+        "sektor": "Eğitim",
+        "meslek": "Baş Öğretmen"
+    },
+    {
+        "id": 980,
+        "sektor": "Sanat",
+        "meslek": "Kıdemli Animatör"
+    },
+    {
+        "id": 981,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Oyun Geliştirici"
+    },
+    {
+        "id": 982,
+        "sektor": "Güvenlik",
+        "meslek": "Profesyonel Güvenlik Uzmanı"
+    },
+    {
+        "id": 983,
+        "sektor": "Spor",
+        "meslek": "Uzman Basketbolcu"
+    },
+    {
+        "id": 984,
+        "sektor": "Mühendislik",
+        "meslek": "Baş İnşaat Mühendisi"
+    },
+    {
+        "id": 985,
+        "sektor": "Mühendislik",
+        "meslek": "Kıdemli Makine Mühendisi"
+    },
+    {
+        "id": 986,
+        "sektor": "Mühendislik",
+        "meslek": "Junior Elektrik Mühendisi"
+    },
+    {
+        "id": 987,
+        "sektor": "Finans",
+        "meslek": "Kıdemli Muhasebeci"
+    },
+    {
+        "id": 988,
+        "sektor": "Finans",
+        "meslek": "Baş Yatırım Uzmanı"
+    },
+    {
+        "id": 989,
+        "sektor": "Teknoloji",
+        "meslek": "Kıdemli Siber Güvenlik Uzmanı"
+    },
+    {
+        "id": 990,
+        "sektor": "Sağlık",
+        "meslek": "Kıdemli Hemşire"
+    },
+    {
+        "id": 991,
+        "sektor": "Teknoloji",
+        "meslek": "Profesyonel Veri Analisti"
+    },
+    {
+        "id": 992,
+        "sektor": "Eğitim",
+        "meslek": "Profesyonel Eğitim Koçu"
+    },
+    {
+        "id": 993,
+        "sektor": "Sağlık",
+        "meslek": "Kıdemli Doktor"
+    },
+    {
+        "id": 994,
+        "sektor": "Spor",
+        "meslek": "Uzman Futbolcu"
+    },
+    {
+        "id": 995,
+        "sektor": "Güvenlik",
+        "meslek": "Kıdemli Asker"
+    },
+    {
+        "id": 996,
+        "sektor": "Güvenlik",
+        "meslek": "Uzman Güvenlik Uzmanı"
+    },
+    {
+        "id": 997,
+        "sektor": "Sağlık",
+        "meslek": "Profesyonel Psikolog"
+    },
+    {
+        "id": 998,
+        "sektor": "Finans",
+        "meslek": "Uzman Muhasebeci"
+    },
+    {
+        "id": 999,
+        "sektor": "Sanat",
+        "meslek": "Baş Grafik Tasarımcı"
+    },
+    {
+        "id": 1000,
+        "sektor": "Teknoloji",
+        "meslek": "Junior Oyun Geliştirici"
+    }
+]
